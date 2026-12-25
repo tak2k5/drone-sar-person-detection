@@ -1,0 +1,152 @@
+# Finding people in forests from a drone: YOLO26l-P2 (branch B)
+
+**English** · [Tiếng Việt](README.vi.md)
+
+Person detection in drone images of forests, for search and rescue. People seen from 10 to 90 m are often only
+5 to 30 pixels tall and partly hidden by trees. This repository holds **branch B** of the FPT University capstone
+project FA26AI71 (*Human Detection for Drones Robust to Environmental Occlusion via Procedural Synthetic Data*):
+a large YOLO26l-P2 detector trained on full-resolution frames. **The proposed method in this repository is my own
+(Tuong Anh Kiet)**: I designed, trained and evaluated it within the team project. It is not the team's final
+deliverable, and the other members' work is not included.
+
+| | |
+|---|---|
+| Task | one class (person), RGB drone and low-altitude images |
+| Data | ForestPersons + NOMAD (10–90 m), plus the team's synthetic renders (Infinigen + MPFB) |
+| Model | YOLO26l-P2 (25.7 M weights, stride-4 head), Ultralytics 8.4 |
+| Versions | B-V1 (one model) → B-V2 (two models fused) → B-V3 (four different models fused, WBF) |
+| Main score | NOMAD AP50 at 10–50 m on 20 unseen test actors: **52.5 → 55.6 → 59.7** |
+| Compute | Kaggle, 2 × T4; training logged to Weights & Biases |
+
+> Demo video: *link coming soon* (YouTube, being edited).
+
+![Branch B pipeline](results/figures/pipeline_branch_b.png)
+
+## Results
+
+Test sets: NOMAD, 20 actors never seen in training (8,471 images), and the ForestPersons test split. AP = AP50:95
+(pycocotools) on the whole 1920 px image. Numbers from my branch B report (`docs/`, not the official team report), Section VI.
+
+| Test set (%) | NOMAD AP | AP50 | AR | ForestPersons AP | AP50 | AR | **AP50 10–50 m** | False alarms / 100 empty frames |
+|---|---|---|---|---|---|---|---|---|
+| YOLO26s, COCO weights, not trained | 12.6 | 18.4 | – | 30.6 | 47.3 | – | – | – |
+| B-V1 | 25.2 | 38.9 | 35.0 | 69.6 | 95.2 | 75.4 | 52.5 | 12 |
+| B-V2 | 27.1 | 41.3 | 38.5 | 69.8 | 95.3 | 75.5 | 55.6 | 15 |
+| **B-V3** | **28.4** | **45.5** | **40.2** | **70.5** | **96.4** | **76.3** | **59.7** | **8** |
+
+- Each step is checked with a paired bootstrap over the 20 test actors: B-V2 − B-V1 = +3.1 [1.1, 5.4] (P < 0.001),
+  B-V3 − B-V2 = +4.2 [1.0, 7.3] (P = 0.003). Every version was frozen by a rule on validation before its test score
+  was computed (validation 54.4 → 58.1 → 61.7).
+- Far and hidden people stay the open problem: at 90 m B-V3 reaches 9.3 AP, and heavily hidden people (v20) stay below
+  8 AP.
+- DINO-R50 trained with the same recipes: equal for the V1 and V2 recipes, 5.1 AP50 lower for V3 ([−8.5, −1.6]).
+- Speed on one T4 (FP16, with the flipped pass), per 1920 frame: 0.20 s (B-V1), 0.42 s (B-V2), 0.89 s (B-V3).
+
+![Test AP by distance and visibility](results/figures/test_ap_by_distance_and_visibility.png)
+
+All numbers in machine-readable form: [`results/test_results.json`](results/test_results.json).
+
+## Proposed method (Tuong Anh Kiet): how the three versions were built
+
+![Why branch B](results/figures/why_branch_b.png)
+
+- **Starting point.** The paper's baselines, YOLOv11n and DINO, trained in the team project with the protocol of ForestPersons
+  (images shrunk to 640 px), miss far and hidden people: test AP 24.1 and 26.0, below 10 AP from 50 m. At 640 px a
+  person at 50 m is about 10 px tall.
+- **B-V1** keeps the native resolution: 960 × 960 crops of the 1920 px frame for training, the whole frame at test, and a
+  stride-4 (P2) head, so an 8–11 px person still covers several cells. Trained 20 epochs from COCO weights with empty
+  forest frames and pasted people (dan-2).
+- **B-V2** fixes what B-V1's errors showed (few distinct people): it fine-tunes B-V1 for 6 epochs with better pasted
+  people (dan-4) and the validation actors, twice with two seeds, and fuses the pair with Weighted Boxes Fusion (WBF).
+  The rule that accepted dan-4 was written before any dan-4 number was known.
+- **B-V3** fights memorisation of the 70 training actors: four models trained from COCO weights, each with context
+  adapters and its own technique (fewer NOMAD frames per epoch, MixStyle, new backgrounds from HERIDAL, synthetic
+  people from the team's renders), weight averaging (SWA), fused by WBF. Members were chosen on validation only.
+
+![B-V3](results/figures/b_v3_four_members.png)
+
+More figures in [`results/figures/`](results/figures/); the full method is in the report.
+
+## Repository layout
+
+```
+data/                     how the datasets were staged on Kaggle, checked and fixed (no images)
+  01_kaggle_staging/        ForestPersons and NOMAD to Kaggle datasets
+  02_dataset_checks/        integrity checks, statistics
+  03_label_fixes/           logged label fixes (applied by code, see train/common_library/fa26_label_fixes.json)
+  04_joint_set_and_labels/  joint ForestPersons + NOMAD dataset, clean labels
+  05_augmentation_and_synthetic/  empty frames, pasted people (dan-2, dan-4, dan-4nb), synthetic people
+  06_eda/                   exploratory data analysis
+train/
+  common_library/           shared code loaded by every notebook (Kaggle dataset fa26ai71-code)
+  b_v1/  b_v2/  b_v3/       training notebooks of the official runs of each version
+  dino_reference/           DINO-R50 with the same recipes
+evaluation/
+  kaggle_notebooks/         scoring, fusion, error analysis, verification of the three versions
+  offline_analysis/         CPU scripts and result tables used by the report
+  visibility_rescoring/     notebook 81: per-visibility scores re-computed with the report's rule
+  pretrained_models_check/  extra checks after the report (see below)
+demo/                     video demo of B-V1/B-V2/B-V3, Gradio web app, frame extraction
+figures_code/             code of the report figures and architecture diagrams
+results/                  figures and result tables
+docs/                     branch B report and slides (PDF; not the official team report)
+DATASETS.md               where to get the data
+```
+
+Notebook names keep their original number (run order) and are in Vietnamese; every notebook explains itself in its
+first cell.
+
+## Reproduce
+
+Everything runs on Kaggle ("Always use latest environment", GPU T4 × 2 or CPU). Keys are never in the code: the
+notebooks read `WANDB_API_KEY` (and `KAGGLE_KEY` where needed) from Kaggle Secrets.
+
+1. Upload `train/common_library/` as the Kaggle dataset `fa26ai71-code`.
+2. Stage the data (`data/01_kaggle_staging`), check it (`02`), build the joint set and clean labels (`04`).
+3. Build the added images: empty frames (notebook 09), dan-2 (15), dan-4 (25), dan-4nb (41), synthetic people (45, 47).
+4. Train: B-V1 `train/b_v1/16_train_Lp2tnd.ipynb`; B-V2 `train/b_v2/19_train_Ld4v.ipynb` twice (`RUN = "Ld4v"`,
+   then `RUN = "Ld4s1v"`), fuse and test with `24_wbf_fusion_and_test.ipynb`; B-V3 notebooks 50, 34, 42, 46 → 48.
+5. Score and fuse B-V3 with `evaluation/kaggle_notebooks/56_kiem_chung_B.ipynb`.
+
+Each notebook checks its inputs (dataset version, md5 of labels and pasted images) in its first cells and stops if one
+is missing or different.
+
+## Model weights
+
+The final weights are attached to the [GitHub Release](../../releases) of this repository (with their md5):
+
+| Version | Members |
+|---|---|
+| B-V1 | `Lp2tnd` best.pt |
+| B-V2 | `Ld4v` best.pt + `Ld4s1v` best.pt (WBF) |
+| B-V3 | `V3ad20` swa.pt + `Lfin4thadms` best.pt + `T13nb` swa.pt + `V3synbft` swa.pt (WBF) |
+
+## Extra checks after the report
+
+Run after the report was written, for the explainer video; **not part of the report**. Models with COCO weights only, no
+training on our data, scored on the same tests (`evaluation/pretrained_models_check/`):
+
+| AP50 (%) | NOMAD 10–50 m | NOMAD 70–90 m | NOMAD all | ForestPersons |
+|---|---|---|---|---|
+| YOLOv8l | 36.4 | 2.1 | 22.6 | **56.1** |
+| YOLO11l | 36.1 | 2.6 | 22.4 | 49.7 |
+| YOLO26l | **40.9** | **3.6** | **26.0** | 52.8 |
+
+On drone images at 10–50 m YOLO26l is ahead (+4.5 [1.0, 7.9] over YOLOv8l, +4.8 [2.0, 7.6] over YOLO11l, bootstrap
+over actors), but on ForestPersons YOLOv8l is higher. The choice of YOLO26 was made before this check. Notebook 80
+also scores YOLO26 n, s, m and x the same way (`results/80_diem.json`).
+
+## The project and the team
+
+FPT University, AI capstone project FA26AI71, group GFA26AI34, 2026.
+Members: Tuong Anh Kiet (leader; author of branch B and of this repository), Nguyen Duc Manh, Quach Gia Phuc,
+Nguyen Viet Anh.
+Supervisor: Mr. Nguyen Xuan Huy. External supervisor: Mr. Nguyen Quoc Trung.
+
+The team project also had a second line (branch A, variants of YOLOv11n, by other members) and a team report; neither
+is part of this repository. The report and slides in `docs/` are my branch B edition, not the official report or deck of the team.
+
+## License and data
+
+Code: [AGPL-3.0](LICENSE) (it builds on Ultralytics, which is AGPL-3.0). The datasets keep their own licenses and are
+not redistributed here; see [DATASETS.md](DATASETS.md).
