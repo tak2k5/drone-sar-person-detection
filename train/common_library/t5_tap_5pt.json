@@ -1,0 +1,62 @@
+{
+ "made": "2026-10-29 17:53",
+ "rule": "Chọn trước tập 5 % (A5) cho T5, là tập con của tập A 10 % (luật chốt 29/10 tối, trước mọi run T5), ghi ra t5_tap_5pt.json.\n\nLuật:\n- NOMAD: 4 trong 7 actor của tập A (4/70 = 5,7 %, gần 5 % nhất; 3 actor là 4,3 %), rút bằng random.Random(2).\n- FP: 13 trong 26 video của tập A; lần rút đầu tiên có tổng số ảnh trong 4,5–5,5 % số ảnh FP train thì nhận (random.Random(3)).\n- A5 nằm trong A nên dùng lại bản tổng hợp của A (không sinh thêm) và cùng nơi đo với A (63 actor ngoài A).",
+ "parent_selection_md5": "4d813bcae83934d671fad5781adf7d6f",
+ "A5": {
+  "nomad_actors": [
+   4,
+   73,
+   87,
+   99
+  ],
+  "nomad_locations": [
+   "Farm",
+   "School",
+   "Golf Course",
+   "Quarry"
+  ],
+  "fp_videos": [
+   "022_FPV_Person_summer_valley",
+   "028_FPV_Person_summer_forest",
+   "038_FPV_Person_summer_forest",
+   "062_FPV_Person_winter_forest",
+   "130_FPV_Person_summer_forest",
+   "145_FPV_Person_summer_forest",
+   "156_FPV_Person_summer_forest",
+   "172_FPV_Person_summer_forest",
+   "195_FPV_Person_winter_forest",
+   "244_FPV_Person_summer_forest",
+   "267_FPV_Person_summer_forest",
+   "289_FPV_Person_summer_forest",
+   "375_FPV_Person_summer_forest"
+  ],
+  "fp_attempt": 9,
+  "nomad": {
+   "n_images": 1700,
+   "n_images_with_ignore": 0,
+   "persons_by_vis": {
+    "100": 114,
+    "20": 746,
+    "40": 482,
+    "70": 358
+   },
+   "n_persons": 1700
+  },
+  "fp": {
+   "n_images": 3389,
+   "n_images_with_ignore": 10,
+   "persons_by_vis": {
+    "100": 5921,
+    "20": 667,
+    "40": 669,
+    "70": 969
+   },
+   "n_persons": 8226
+  },
+  "frac_images": {
+   "nomad": 0.0565,
+   "fp": 0.0502
+  }
+ },
+ "selection_md5": "ce25708de0b8600e2ff734c0a880bd35"
+}

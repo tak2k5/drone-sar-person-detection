@@ -1,0 +1,3643 @@
+[
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0001.jpg",
+  "src_id": 19819,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0001.jpg",
+  "src_id": 19820,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0180.jpg",
+  "src_id": 19821,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0180.jpg",
+  "src_id": 19822,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0181.jpg",
+  "src_id": 19823,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0181.jpg",
+  "src_id": 19824,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0182.jpg",
+  "src_id": 19825,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0182.jpg",
+  "src_id": 19826,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0183.jpg",
+  "src_id": 19827,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0183.jpg",
+  "src_id": 19828,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0184.jpg",
+  "src_id": 19829,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0184.jpg",
+  "src_id": 19830,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0185.jpg",
+  "src_id": 19831,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0185.jpg",
+  "src_id": 19832,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0186.jpg",
+  "src_id": 19833,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0186.jpg",
+  "src_id": 19834,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0187.jpg",
+  "src_id": 19835,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0187.jpg",
+  "src_id": 19836,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0296.jpg",
+  "src_id": 19838,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0298.jpg",
+  "src_id": 19839,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0298.jpg",
+  "src_id": 19840,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0300.jpg",
+  "src_id": 19841,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0300.jpg",
+  "src_id": 19842,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0302.jpg",
+  "src_id": 19843,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0302.jpg",
+  "src_id": 19844,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0304.jpg",
+  "src_id": 19845,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0304.jpg",
+  "src_id": 19846,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0306.jpg",
+  "src_id": 19847,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0306.jpg",
+  "src_id": 19848,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0308.jpg",
+  "src_id": 19849,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0308.jpg",
+  "src_id": 19850,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0310.jpg",
+  "src_id": 19851,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0310.jpg",
+  "src_id": 19852,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0330.jpg",
+  "src_id": 19853,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0330.jpg",
+  "src_id": 19854,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0420.jpg",
+  "src_id": 19855,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0420.jpg",
+  "src_id": 19856,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0434.jpg",
+  "src_id": 19857,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0434.jpg",
+  "src_id": 19858,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0436.jpg",
+  "src_id": 19859,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0436.jpg",
+  "src_id": 19860,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0438.jpg",
+  "src_id": 19861,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0438.jpg",
+  "src_id": 19862,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0440.jpg",
+  "src_id": 19863,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0440.jpg",
+  "src_id": 19864,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0442.jpg",
+  "src_id": 19865,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0442.jpg",
+  "src_id": 19866,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0444.jpg",
+  "src_id": 19867,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0444.jpg",
+  "src_id": 19868,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0446.jpg",
+  "src_id": 19869,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0446.jpg",
+  "src_id": 19870,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0448.jpg",
+  "src_id": 19871,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0448.jpg",
+  "src_id": 19872,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0450.jpg",
+  "src_id": 19873,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0450.jpg",
+  "src_id": 19874,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0452.jpg",
+  "src_id": 19875,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0452.jpg",
+  "src_id": 19876,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0454.jpg",
+  "src_id": 19877,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0454.jpg",
+  "src_id": 19878,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0456.jpg",
+  "src_id": 19879,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0456.jpg",
+  "src_id": 19880,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0458.jpg",
+  "src_id": 19881,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0458.jpg",
+  "src_id": 19882,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0460.jpg",
+  "src_id": 19883,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0460.jpg",
+  "src_id": 19884,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0462.jpg",
+  "src_id": 19885,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0462.jpg",
+  "src_id": 19886,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0464.jpg",
+  "src_id": 19887,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0464.jpg",
+  "src_id": 19888,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0466.jpg",
+  "src_id": 19889,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0466.jpg",
+  "src_id": 19890,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0600.jpg",
+  "src_id": 19891,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0600.jpg",
+  "src_id": 19892,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0601.jpg",
+  "src_id": 19893,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0601.jpg",
+  "src_id": 19894,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0602.jpg",
+  "src_id": 19895,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0602.jpg",
+  "src_id": 19896,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0603.jpg",
+  "src_id": 19897,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0603.jpg",
+  "src_id": 19898,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0604.jpg",
+  "src_id": 19899,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0604.jpg",
+  "src_id": 19900,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0605.jpg",
+  "src_id": 19901,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0605.jpg",
+  "src_id": 19902,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0606.jpg",
+  "src_id": 19903,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0606.jpg",
+  "src_id": 19904,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0607.jpg",
+  "src_id": 19905,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0607.jpg",
+  "src_id": 19906,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0750.jpg",
+  "src_id": 19907,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0750.jpg",
+  "src_id": 19908,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0795.jpg",
+  "src_id": 19909,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0795.jpg",
+  "src_id": 19910,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0900.jpg",
+  "src_id": 19911,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0900.jpg",
+  "src_id": 19912,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0902.jpg",
+  "src_id": 19913,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0902.jpg",
+  "src_id": 19914,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0904.jpg",
+  "src_id": 19915,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0904.jpg",
+  "src_id": 19916,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0906.jpg",
+  "src_id": 19917,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0906.jpg",
+  "src_id": 19918,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0908.jpg",
+  "src_id": 19919,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0908.jpg",
+  "src_id": 19920,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0910.jpg",
+  "src_id": 19921,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0910.jpg",
+  "src_id": 19922,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0912.jpg",
+  "src_id": 19923,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0912.jpg",
+  "src_id": 19924,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0914.jpg",
+  "src_id": 19925,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0914.jpg",
+  "src_id": 19926,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0916.jpg",
+  "src_id": 19927,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0916.jpg",
+  "src_id": 19928,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0918.jpg",
+  "src_id": 19929,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0918.jpg",
+  "src_id": 19930,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0920.jpg",
+  "src_id": 19931,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0920.jpg",
+  "src_id": 19932,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0960.jpg",
+  "src_id": 19933,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0960.jpg",
+  "src_id": 19934,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0990.jpg",
+  "src_id": 19935,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0990.jpg",
+  "src_id": 19936,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0995.jpg",
+  "src_id": 19937,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f0995.jpg",
+  "src_id": 19938,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1000.jpg",
+  "src_id": 19939,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1000.jpg",
+  "src_id": 19940,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1005.jpg",
+  "src_id": 19941,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1005.jpg",
+  "src_id": 19942,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1010.jpg",
+  "src_id": 19943,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1010.jpg",
+  "src_id": 19944,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1015.jpg",
+  "src_id": 19945,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1015.jpg",
+  "src_id": 19946,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1020.jpg",
+  "src_id": 19947,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1020.jpg",
+  "src_id": 19948,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1025.jpg",
+  "src_id": 19949,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1025.jpg",
+  "src_id": 19950,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1030.jpg",
+  "src_id": 19951,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1030.jpg",
+  "src_id": 19952,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1035.jpg",
+  "src_id": 19953,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1035.jpg",
+  "src_id": 19954,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1040.jpg",
+  "src_id": 19955,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1040.jpg",
+  "src_id": 19956,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1045.jpg",
+  "src_id": 19957,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1045.jpg",
+  "src_id": 19958,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1050.jpg",
+  "src_id": 19959,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1050.jpg",
+  "src_id": 19960,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1055.jpg",
+  "src_id": 19961,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1055.jpg",
+  "src_id": 19962,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1060.jpg",
+  "src_id": 19963,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1060.jpg",
+  "src_id": 19964,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1175.jpg",
+  "src_id": 19965,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1175.jpg",
+  "src_id": 19966,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1220.jpg",
+  "src_id": 19967,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1220.jpg",
+  "src_id": 19968,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1225.jpg",
+  "src_id": 19969,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1225.jpg",
+  "src_id": 19970,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1230.jpg",
+  "src_id": 19971,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1230.jpg",
+  "src_id": 19972,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1235.jpg",
+  "src_id": 19973,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1235.jpg",
+  "src_id": 19974,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1240.jpg",
+  "src_id": 19975,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1240.jpg",
+  "src_id": 19976,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1245.jpg",
+  "src_id": 19977,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1245.jpg",
+  "src_id": 19978,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1250.jpg",
+  "src_id": 19979,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1250.jpg",
+  "src_id": 19980,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1255.jpg",
+  "src_id": 19981,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1255.jpg",
+  "src_id": 19982,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1260.jpg",
+  "src_id": 19983,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1260.jpg",
+  "src_id": 19984,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1380.jpg",
+  "src_id": 19985,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1380.jpg",
+  "src_id": 19986,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1393.jpg",
+  "src_id": 19987,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a50/Actor046_a50_f1393.jpg",
+  "src_id": 19988,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0001.jpg",
+  "src_id": 19989,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0001.jpg",
+  "src_id": 19990,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0240.jpg",
+  "src_id": 19991,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0240.jpg",
+  "src_id": 19992,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0241.jpg",
+  "src_id": 19993,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0241.jpg",
+  "src_id": 19994,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0242.jpg",
+  "src_id": 19995,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0242.jpg",
+  "src_id": 19996,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0243.jpg",
+  "src_id": 19997,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0243.jpg",
+  "src_id": 19998,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0244.jpg",
+  "src_id": 19999,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0244.jpg",
+  "src_id": 20000,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0245.jpg",
+  "src_id": 20001,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0245.jpg",
+  "src_id": 20002,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0246.jpg",
+  "src_id": 20003,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0246.jpg",
+  "src_id": 20004,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0247.jpg",
+  "src_id": 20005,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0247.jpg",
+  "src_id": 20006,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0248.jpg",
+  "src_id": 20007,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0248.jpg",
+  "src_id": 20008,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0249.jpg",
+  "src_id": 20009,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0249.jpg",
+  "src_id": 20010,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0250.jpg",
+  "src_id": 20011,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0250.jpg",
+  "src_id": 20012,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0251.jpg",
+  "src_id": 20013,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0251.jpg",
+  "src_id": 20014,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0252.jpg",
+  "src_id": 20015,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0252.jpg",
+  "src_id": 20016,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0253.jpg",
+  "src_id": 20017,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0253.jpg",
+  "src_id": 20018,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0254.jpg",
+  "src_id": 20019,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0254.jpg",
+  "src_id": 20020,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0255.jpg",
+  "src_id": 20021,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0255.jpg",
+  "src_id": 20022,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0256.jpg",
+  "src_id": 20023,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0256.jpg",
+  "src_id": 20024,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0259.jpg",
+  "src_id": 20025,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0259.jpg",
+  "src_id": 20026,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0262.jpg",
+  "src_id": 20028,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0330.jpg",
+  "src_id": 20029,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0330.jpg",
+  "src_id": 20030,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0331.jpg",
+  "src_id": 20031,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0331.jpg",
+  "src_id": 20032,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0332.jpg",
+  "src_id": 20033,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0332.jpg",
+  "src_id": 20034,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0333.jpg",
+  "src_id": 20035,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0333.jpg",
+  "src_id": 20036,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0334.jpg",
+  "src_id": 20037,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0334.jpg",
+  "src_id": 20038,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0335.jpg",
+  "src_id": 20039,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0335.jpg",
+  "src_id": 20040,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0336.jpg",
+  "src_id": 20041,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0336.jpg",
+  "src_id": 20042,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0337.jpg",
+  "src_id": 20043,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0337.jpg",
+  "src_id": 20044,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0338.jpg",
+  "src_id": 20045,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0338.jpg",
+  "src_id": 20046,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0339.jpg",
+  "src_id": 20047,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0339.jpg",
+  "src_id": 20048,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0340.jpg",
+  "src_id": 20049,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0340.jpg",
+  "src_id": 20050,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0341.jpg",
+  "src_id": 20051,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0341.jpg",
+  "src_id": 20052,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0360.jpg",
+  "src_id": 20053,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0360.jpg",
+  "src_id": 20054,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0480.jpg",
+  "src_id": 20055,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0480.jpg",
+  "src_id": 20056,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0482.jpg",
+  "src_id": 20057,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0482.jpg",
+  "src_id": 20058,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0484.jpg",
+  "src_id": 20059,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0484.jpg",
+  "src_id": 20060,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0486.jpg",
+  "src_id": 20061,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0486.jpg",
+  "src_id": 20062,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0488.jpg",
+  "src_id": 20063,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0488.jpg",
+  "src_id": 20064,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0490.jpg",
+  "src_id": 20065,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0490.jpg",
+  "src_id": 20066,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0492.jpg",
+  "src_id": 20067,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0492.jpg",
+  "src_id": 20068,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0494.jpg",
+  "src_id": 20069,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0494.jpg",
+  "src_id": 20070,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0496.jpg",
+  "src_id": 20071,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0496.jpg",
+  "src_id": 20072,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0498.jpg",
+  "src_id": 20073,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0498.jpg",
+  "src_id": 20074,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0500.jpg",
+  "src_id": 20075,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0500.jpg",
+  "src_id": 20076,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0502.jpg",
+  "src_id": 20077,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0502.jpg",
+  "src_id": 20078,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0504.jpg",
+  "src_id": 20079,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0504.jpg",
+  "src_id": 20080,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0506.jpg",
+  "src_id": 20081,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0506.jpg",
+  "src_id": 20082,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0616.jpg",
+  "src_id": 20083,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0616.jpg",
+  "src_id": 20084,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0618.jpg",
+  "src_id": 20085,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0618.jpg",
+  "src_id": 20086,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0620.jpg",
+  "src_id": 20087,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0620.jpg",
+  "src_id": 20088,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0622.jpg",
+  "src_id": 20089,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0622.jpg",
+  "src_id": 20090,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0624.jpg",
+  "src_id": 20091,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0624.jpg",
+  "src_id": 20092,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0626.jpg",
+  "src_id": 20093,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0626.jpg",
+  "src_id": 20094,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0628.jpg",
+  "src_id": 20095,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0628.jpg",
+  "src_id": 20096,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0630.jpg",
+  "src_id": 20097,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0630.jpg",
+  "src_id": 20098,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0632.jpg",
+  "src_id": 20099,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0632.jpg",
+  "src_id": 20100,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0634.jpg",
+  "src_id": 20101,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0634.jpg",
+  "src_id": 20102,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0780.jpg",
+  "src_id": 20103,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0780.jpg",
+  "src_id": 20104,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0810.jpg",
+  "src_id": 20105,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0810.jpg",
+  "src_id": 20106,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0900.jpg",
+  "src_id": 20107,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0900.jpg",
+  "src_id": 20108,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0904.jpg",
+  "src_id": 20109,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0904.jpg",
+  "src_id": 20110,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0908.jpg",
+  "src_id": 20111,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0908.jpg",
+  "src_id": 20112,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0912.jpg",
+  "src_id": 20113,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0912.jpg",
+  "src_id": 20114,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0916.jpg",
+  "src_id": 20115,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0916.jpg",
+  "src_id": 20116,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0920.jpg",
+  "src_id": 20117,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0920.jpg",
+  "src_id": 20118,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0924.jpg",
+  "src_id": 20119,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0924.jpg",
+  "src_id": 20120,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0928.jpg",
+  "src_id": 20121,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0928.jpg",
+  "src_id": 20122,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0932.jpg",
+  "src_id": 20123,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0932.jpg",
+  "src_id": 20124,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0936.jpg",
+  "src_id": 20125,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0936.jpg",
+  "src_id": 20126,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0940.jpg",
+  "src_id": 20127,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0940.jpg",
+  "src_id": 20128,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0944.jpg",
+  "src_id": 20129,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0944.jpg",
+  "src_id": 20130,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0948.jpg",
+  "src_id": 20131,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0948.jpg",
+  "src_id": 20132,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0951.jpg",
+  "src_id": 20133,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0951.jpg",
+  "src_id": 20134,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0956.jpg",
+  "src_id": 20135,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0956.jpg",
+  "src_id": 20136,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0960.jpg",
+  "src_id": 20137,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0960.jpg",
+  "src_id": 20138,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0990.jpg",
+  "src_id": 20139,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f0990.jpg",
+  "src_id": 20140,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1045.jpg",
+  "src_id": 20141,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1045.jpg",
+  "src_id": 20142,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1050.jpg",
+  "src_id": 20143,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1050.jpg",
+  "src_id": 20144,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1065.jpg",
+  "src_id": 20145,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1065.jpg",
+  "src_id": 20146,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1085.jpg",
+  "src_id": 20147,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1085.jpg",
+  "src_id": 20148,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1105.jpg",
+  "src_id": 20149,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1105.jpg",
+  "src_id": 20150,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1290.jpg",
+  "src_id": 20151,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1290.jpg",
+  "src_id": 20152,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1320.jpg",
+  "src_id": 20153,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1320.jpg",
+  "src_id": 20154,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1410.jpg",
+  "src_id": 20155,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1410.jpg",
+  "src_id": 20156,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1434.jpg",
+  "src_id": 20157,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a70/Actor046_a70_f1434.jpg",
+  "src_id": 20158,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0001.jpg",
+  "src_id": 20159,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0001.jpg",
+  "src_id": 20160,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0216.jpg",
+  "src_id": 20161,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0216.jpg",
+  "src_id": 20162,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0218.jpg",
+  "src_id": 20163,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0218.jpg",
+  "src_id": 20164,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0220.jpg",
+  "src_id": 20165,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0220.jpg",
+  "src_id": 20166,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0222.jpg",
+  "src_id": 20167,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0222.jpg",
+  "src_id": 20168,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0224.jpg",
+  "src_id": 20169,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0224.jpg",
+  "src_id": 20170,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0226.jpg",
+  "src_id": 20171,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0226.jpg",
+  "src_id": 20172,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0227.jpg",
+  "src_id": 20173,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0227.jpg",
+  "src_id": 20174,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0228.jpg",
+  "src_id": 20175,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0228.jpg",
+  "src_id": 20176,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0229.jpg",
+  "src_id": 20177,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0229.jpg",
+  "src_id": 20178,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0230.jpg",
+  "src_id": 20179,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0230.jpg",
+  "src_id": 20180,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0231.jpg",
+  "src_id": 20181,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0231.jpg",
+  "src_id": 20182,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0232.jpg",
+  "src_id": 20183,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0232.jpg",
+  "src_id": 20184,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0233.jpg",
+  "src_id": 20186,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0330.jpg",
+  "src_id": 20187,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0330.jpg",
+  "src_id": 20188,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0336.jpg",
+  "src_id": 20189,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0336.jpg",
+  "src_id": 20190,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0337.jpg",
+  "src_id": 20191,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0337.jpg",
+  "src_id": 20192,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0338.jpg",
+  "src_id": 20193,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0338.jpg",
+  "src_id": 20194,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0339.jpg",
+  "src_id": 20195,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0339.jpg",
+  "src_id": 20196,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0340.jpg",
+  "src_id": 20197,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0340.jpg",
+  "src_id": 20198,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0341.jpg",
+  "src_id": 20199,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0341.jpg",
+  "src_id": 20200,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0342.jpg",
+  "src_id": 20201,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0342.jpg",
+  "src_id": 20202,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0343.jpg",
+  "src_id": 20203,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0343.jpg",
+  "src_id": 20204,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0344.jpg",
+  "src_id": 20205,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0344.jpg",
+  "src_id": 20206,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0345.jpg",
+  "src_id": 20207,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0345.jpg",
+  "src_id": 20208,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0346.jpg",
+  "src_id": 20209,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0346.jpg",
+  "src_id": 20210,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0347.jpg",
+  "src_id": 20211,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0347.jpg",
+  "src_id": 20212,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0390.jpg",
+  "src_id": 20213,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0390.jpg",
+  "src_id": 20214,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0526.jpg",
+  "src_id": 20215,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0526.jpg",
+  "src_id": 20216,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0528.jpg",
+  "src_id": 20217,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0528.jpg",
+  "src_id": 20218,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0530.jpg",
+  "src_id": 20219,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0530.jpg",
+  "src_id": 20220,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0532.jpg",
+  "src_id": 20221,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0532.jpg",
+  "src_id": 20222,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0534.jpg",
+  "src_id": 20223,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0534.jpg",
+  "src_id": 20224,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0536.jpg",
+  "src_id": 20226,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0538.jpg",
+  "src_id": 20227,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0538.jpg",
+  "src_id": 20228,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0540.jpg",
+  "src_id": 20229,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0540.jpg",
+  "src_id": 20230,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0542.jpg",
+  "src_id": 20231,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0542.jpg",
+  "src_id": 20232,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0544.jpg",
+  "src_id": 20233,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0544.jpg",
+  "src_id": 20234,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0546.jpg",
+  "src_id": 20235,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0546.jpg",
+  "src_id": 20236,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0548.jpg",
+  "src_id": 20237,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0548.jpg",
+  "src_id": 20238,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0650.jpg",
+  "src_id": 20239,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0650.jpg",
+  "src_id": 20240,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0652.jpg",
+  "src_id": 20241,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0652.jpg",
+  "src_id": 20242,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0654.jpg",
+  "src_id": 20243,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0654.jpg",
+  "src_id": 20244,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0656.jpg",
+  "src_id": 20245,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0656.jpg",
+  "src_id": 20246,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0658.jpg",
+  "src_id": 20247,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0658.jpg",
+  "src_id": 20248,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0660.jpg",
+  "src_id": 20249,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0660.jpg",
+  "src_id": 20250,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0662.jpg",
+  "src_id": 20251,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0662.jpg",
+  "src_id": 20252,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0664.jpg",
+  "src_id": 20253,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0664.jpg",
+  "src_id": 20254,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0690.jpg",
+  "src_id": 20255,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0690.jpg",
+  "src_id": 20256,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0900.jpg",
+  "src_id": 20257,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0900.jpg",
+  "src_id": 20258,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0960.jpg",
+  "src_id": 20259,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f0960.jpg",
+  "src_id": 20260,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1070.jpg",
+  "src_id": 20261,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1070.jpg",
+  "src_id": 20262,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1080.jpg",
+  "src_id": 20263,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1080.jpg",
+  "src_id": 20264,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1084.jpg",
+  "src_id": 20265,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1084.jpg",
+  "src_id": 20266,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1088.jpg",
+  "src_id": 20267,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1088.jpg",
+  "src_id": 20268,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1092.jpg",
+  "src_id": 20269,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1092.jpg",
+  "src_id": 20270,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1096.jpg",
+  "src_id": 20271,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1096.jpg",
+  "src_id": 20272,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1100.jpg",
+  "src_id": 20274,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1104.jpg",
+  "src_id": 20276,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1108.jpg",
+  "src_id": 20278,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1112.jpg",
+  "src_id": 20279,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1112.jpg",
+  "src_id": 20280,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1116.jpg",
+  "src_id": 20281,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1116.jpg",
+  "src_id": 20282,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1120.jpg",
+  "src_id": 20283,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1120.jpg",
+  "src_id": 20284,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1124.jpg",
+  "src_id": 20285,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1124.jpg",
+  "src_id": 20286,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1128.jpg",
+  "src_id": 20287,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1128.jpg",
+  "src_id": 20288,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1230.jpg",
+  "src_id": 20289,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1230.jpg",
+  "src_id": 20290,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1235.jpg",
+  "src_id": 20291,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1235.jpg",
+  "src_id": 20292,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1240.jpg",
+  "src_id": 20293,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1240.jpg",
+  "src_id": 20294,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1245.jpg",
+  "src_id": 20295,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1245.jpg",
+  "src_id": 20296,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1250.jpg",
+  "src_id": 20297,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1250.jpg",
+  "src_id": 20298,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1255.jpg",
+  "src_id": 20299,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1255.jpg",
+  "src_id": 20300,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1260.jpg",
+  "src_id": 20301,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1260.jpg",
+  "src_id": 20302,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1265.jpg",
+  "src_id": 20303,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1265.jpg",
+  "src_id": 20304,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1270.jpg",
+  "src_id": 20305,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1270.jpg",
+  "src_id": 20306,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1275.jpg",
+  "src_id": 20307,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1275.jpg",
+  "src_id": 20308,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1280.jpg",
+  "src_id": 20309,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1280.jpg",
+  "src_id": 20310,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1285.jpg",
+  "src_id": 20311,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1285.jpg",
+  "src_id": 20312,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1290.jpg",
+  "src_id": 20313,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1290.jpg",
+  "src_id": 20314,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1295.jpg",
+  "src_id": 20315,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1295.jpg",
+  "src_id": 20316,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1300.jpg",
+  "src_id": 20317,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1300.jpg",
+  "src_id": 20318,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1305.jpg",
+  "src_id": 20319,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1305.jpg",
+  "src_id": 20320,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1310.jpg",
+  "src_id": 20321,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1310.jpg",
+  "src_id": 20322,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1560.jpg",
+  "src_id": 20323,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1560.jpg",
+  "src_id": 20324,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1740.jpg",
+  "src_id": 20325,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1740.jpg",
+  "src_id": 20326,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1764.jpg",
+  "src_id": 20327,
+  "action": "keep",
+  "why": "Actor046: box actor (di chuyển, mức nhìn thấy theo kịch bản Walking/Hiding)"
+ },
+ {
+  "source": "nomad",
+  "file": "Actor046/Actor046_a90/Actor046_a90_f1764.jpg",
+  "src_id": 20328,
+  "action": "ignore",
+  "why": "Actor046: người ngoài (non-actor, đứng yên) theo metadata.json; không thưởng, không phạt"
+ },
+ {
+  "source": "fp",
+  "file": "122_FPV_Person_summer_forest/122_FPV_Person_summer_forest-0064.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (test): 3 người ngồi trong rừng, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "012_FPV_Person_summer_forest/012_FPV_Person_summer_forest-0031.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (test): có dáng người cạnh gốc cây giữa ảnh và đồ vật ở mép phải, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "323_FPV_Person_summer_forest/323_FPV_Person_summer_forest-0050.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (train): 2 người ngồi bên trái, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "323_FPV_Person_summer_forest/323_FPV_Person_summer_forest-0045.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (train): 2 người ngồi bên trái, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "303_FPV_Person_summer_forest/303_FPV_Person_summer_forest-0043.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (train): 3 người (ngồi, nằm), ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "316_FPV_Person_summer_forest/316_FPV_Person_summer_forest-0111.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (train): 1 người nằm gần camera và 2 người phía sau, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "056_FPV_Person_summer_forest/056_FPV_Person_summer_forest-0066.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (train): 1 người ngồi dựa gốc cây, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "152_FPV_Person_summer_forest/152_FPV_Person_summer_forest-0008.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (train): có dáng người đứng sau thân cây giữa ảnh, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "163_FPV_Person_summer_forest/163_FPV_Person_summer_forest-0028.jpg",
+  "action": "exclude_image",
+  "why": "01e fp_empty (train): có dáng người ngồi xa giữa ảnh, ảnh không có box nào; bỏ ảnh để không phạt model khi phát hiện người chưa gán nhãn"
+ },
+ {
+  "source": "fp",
+  "file": "095_FPV_Person_summer_forest/095_FPV_Person_summer_forest-0062.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh train không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "111_FPV_Person_summer_forest/111_FPV_Person_summer_forest-0019.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh train không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "133_FPV_Person_summer_forest/133_FPV_Person_summer_forest-0008.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh train không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "199_FPV_Person_summer_forest/199_FPV_Person_summer_forest-0014.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh train không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "329_FPV_Person_summer_forest/329_FPV_Person_summer_forest-0047.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh train không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "329_FPV_Person_summer_forest/329_FPV_Person_summer_forest-0072.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh train không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "043_FPV_Person_summer_forest/043_FPV_Person_summer_forest-0014.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh test không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "160_FPV_Person_summer_forest/160_FPV_Person_summer_forest-0041.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh test không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "160_FPV_Person_summer_forest/160_FPV_Person_summer_forest-0058.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh test không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "160_FPV_Person_summer_forest/160_FPV_Person_summer_forest-0077.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh test không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ },
+ {
+  "source": "fp",
+  "file": "160_FPV_Person_summer_forest/160_FPV_Person_summer_forest-0092.jpg",
+  "action": "exclude_image",
+  "why": "28/10: ảnh test không có box nào (báo cáo rà soát FP: image_without_annotations) nhưng 3 khung liền trước và 3 khung liền sau đều có người -> nghi thiếu nhãn; bỏ ảnh"
+ }
+]
