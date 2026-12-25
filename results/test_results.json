@@ -1,0 +1,40 @@
+{
+  "_source": "Main capstone report (25/12/2026 edition) and its branch-B-only edition in docs/. Test splits: NOMAD 20 unseen actors (8,471 images), ForestPersons test split. AP = AP50:95, pycocotools, whole 1920 px image.",
+  "overall_test": {
+    "columns": ["NOMAD AP", "NOMAD AP50", "NOMAD AR", "ForestPersons AP", "ForestPersons AP50", "ForestPersons AR", "NOMAD AP50 10-50 m", "False alarms per 100 empty frames"],
+    "YOLO26s COCO weights, not trained": [12.6, 18.4, null, 30.6, 47.3, null, null, null],
+    "B-V1": [25.2, 38.9, 35.0, 69.6, 95.2, 75.4, 52.5, 12],
+    "B-V2": [27.1, 41.3, 38.5, 69.8, 95.3, 75.5, 55.6, 15],
+    "B-V3": [28.4, 45.5, 40.2, 70.5, 96.4, 76.3, 59.7, 8]
+  },
+  "goal_metric_steps": {
+    "metric": "NOMAD AP50 at 10-50 m, test, paired bootstrap over the 20 test actors (2,000 draws)",
+    "B-V2 minus B-V1": {"delta": 3.1, "ci95": [1.1, 5.4], "p": "< 0.001"},
+    "B-V3 minus B-V2": {"delta": 4.2, "ci95": [1.0, 7.3], "p": 0.003},
+    "validation_goal_metric": {"B-V1": 54.4, "B-V2": 58.1, "B-V3": 61.7}
+  },
+  "nomad_test_by_distance_AP_AP50": {
+    "columns": ["10 m", "30 m", "50 m", "70 m", "90 m", "10-50 m", "70-90 m"],
+    "B-V1": [[54.9, 73.2], [36.1, 54.8], [15.8, 28.4], [9.2, 18.6], [6.4, 14.2], [36.0, 52.5], [7.6, 15.9]],
+    "B-V2": [[56.8, 74.6], [37.9, 57.5], [19.2, 33.2], [10.5, 20.5], [7.3, 15.2], [38.4, 55.6], [8.8, 17.7]],
+    "B-V3": [[55.5, 74.8], [40.9, 63.2], [21.4, 39.8], [12.3, 24.6], [9.3, 21.2], [39.6, 59.7], [10.6, 22.6]]
+  },
+  "nomad_test_by_visibility_AP_AP50": {
+    "_note": "each visibility group is scored only on the images that contain that group (report rule IV.4.5)",
+    "columns": ["v20", "v40", "v70", "v100"],
+    "B-V1": [[6.2, 11.7], [22.8, 38.5], [45.0, 65.4], [51.3, 68.6]],
+    "B-V2": [[6.6, 11.8], [24.9, 41.4], [48.2, 69.7], [54.5, 73.8]],
+    "B-V3": [[7.2, 14.2], [26.5, 47.5], [49.6, 74.2], [54.4, 75.6]]
+  },
+  "dino_vs_yolo_same_recipe": {
+    "metric": "NOMAD AP50 10-50 m, test, same images",
+    "V1 recipe": {"DINO-R50": 52.4, "YOLO26l-P2": 52.9},
+    "V2 recipe": {"DINO-R50": 57.2, "YOLO26l-P2": 56.1},
+    "V3 recipe": {"DINO-R50": 54.4, "YOLO26l-P2": 59.5, "delta_DINO_minus_YOLO": -5.1, "ci95": [-8.5, -1.6]}
+  },
+  "inference_time_s_per_1920_frame": {"_hw": "one T4, FP16, with the flipped pass", "B-V1": 0.20, "B-V2": 0.42, "B-V3": 0.89},
+  "baselines_team_real_dataset": {
+    "_note": "paper protocol [ForestPersons], team real dataset (7,819 test images); a different test split from branch B, so not directly comparable",
+    "YOLOv11n test AP": 24.1, "DINO test AP": 26.0
+  }
+}

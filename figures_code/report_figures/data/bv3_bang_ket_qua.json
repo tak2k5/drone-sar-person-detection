@@ -1,0 +1,142 @@
+{
+ "note": "B-V3 = WBF of V3ad20 SWA + Lfin4thadms + T13nb SWA + V3synbft SWA (final B-V3, same files as k28test 59.93). fa26_common.coco_metrics (pycocotools); saved files drop dets < 0.005, so values can be 0.1-0.2 below the official evaluator (B-V2 from the same files: test NOMAD 10-50 AP50 55.72 vs 55.6 official).",
+ "test_nomad_overall": {
+  "B-V3": {
+   "AP": 28.46,
+   "AP50": 45.77,
+   "AP75": 29.63,
+   "AR100": 42.87
+  },
+  "B-V2_same_files": {
+   "AP": 27.19,
+   "AP50": 41.45,
+   "AP75": 29.24,
+   "AR100": 39.7
+  }
+ },
+ "test_fp_overall": {
+  "B-V3": {
+   "AP": 70.63,
+   "AP50": 96.36,
+   "AP75": 83.61,
+   "AR100": 76.78
+  },
+  "B-V2_same_files": {
+   "AP": 69.85,
+   "AP50": 95.59,
+   "AP75": 82.34,
+   "AR100": 75.83
+  }
+ },
+ "test_fp_by_vis": {
+  "v20": {
+   "AP": 28.42,
+   "AP50": 61.32
+  },
+  "v40": {
+   "AP": 46.95,
+   "AP50": 84.87
+  },
+  "v70": {
+   "AP": 64.7,
+   "AP50": 95.95
+  },
+  "v100": {
+   "AP": 74.52,
+   "AP50": 98.33
+  }
+ },
+ "val_nomad_overall": {
+  "B-V3": {
+   "AP": 30.39,
+   "AP50": 49.7,
+   "AP75": 30.95,
+   "AR100": 43.33
+  },
+  "check_10_50_AP50": 61.84
+ },
+ "val_fp_overall": "not computed: ForestPersons validation predictions are not saved for all four members",
+ "test_bootstrap_BV3_minus_BV2_nomad_AP50": {
+  "all": {
+   "delta_AP50": 4.32,
+   "ci95": [
+    1.38,
+    7.33
+   ],
+   "p_le0": 0.0005,
+   "resamples": 2000,
+   "seed": 0,
+   "actors": 20
+  },
+  "70-90": {
+   "delta_AP50": 5.01,
+   "ci95": [
+    0.22,
+    9.7
+   ],
+   "p_le0": 0.0185,
+   "resamples": 2000,
+   "seed": 0,
+   "actors": 20
+  },
+  "10-50": {
+   "delta_AP50": 4.21,
+   "ci95": [
+    1.04,
+    7.39
+   ],
+   "p_le0": 0.0035,
+   "resamples": 2000,
+   "seed": 0,
+   "actors": 20
+  }
+ },
+ "val_bootstrap": "not computed: B-V2 twin-pair (Ld4 + Ld4s1) validation predictions are not at hand",
+ "false_alarms_test_tn": {
+  "n_images": 100,
+  "n_images_10_50": 60,
+  "B-V3": {
+   ">=0.25": {
+    "all": 8,
+    "10-50": 5
+   },
+   ">=0.5": {
+    "all": 2,
+    "10-50": 1
+   }
+  },
+  "note": "count of fused detections at or above the score on the empty images (test actors, 5 heights each)"
+ },
+ "test_nomad_by_range": {
+  "10-50": {
+   "AP": 39.69,
+   "AP50": 59.93
+  },
+  "70-90": {
+   "AP": 10.7,
+   "AP50": 22.79
+  }
+ },
+ "test_nomad_by_distance": {
+  "10m": {
+   "AP": 55.6,
+   "AP50": 74.91
+  },
+  "30m": {
+   "AP": 41.02,
+   "AP50": 63.4
+  },
+  "50m": {
+   "AP": 21.45,
+   "AP50": 40.04
+  },
+  "70m": {
+   "AP": 12.33,
+   "AP50": 24.84
+  },
+  "90m": {
+   "AP": 9.37,
+   "AP50": 21.37
+  }
+ }
+}
