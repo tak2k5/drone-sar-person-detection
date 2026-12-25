@@ -1,0 +1,28 @@
+TRƯỚC VÀ SAU KHI TRAIN: YOLO26l chưa train so với B-V3 (ngưỡng vẽ 0,25)
+
+A. Video (không có đáp án: số khung người vẽ ra, gồm cả báo nhầm)
+video                                       khung  chưa train    B-V3  B-V3 nhiều hơn   bằng  ít hơn
+1795662036499_5916073900801594017_g35029      570        2.81    2.31              29    293     248
+1796085759530_5916073900801594017_g39277      524        1.55    0.91              30    220     274
+1796085759648_5916073900801594017_g39277      576        0.78    0.46             134    230     212
+nomad_video_actor098_10m_zoom1-3_30s          450        0.71    0.84              85    331      34
+nomad_video_actor098_30m_zoom2-0_30s          450        0.31    0.33               9    441       0
+okutama_1-2-5_10mche_20s                      300        4.21    3.12              23     79     198
+okutama_2-1-1_10m_20s                         300        7.24    3.42               0      1     299
+
+B. NOMAD phần chấm điểm (có đáp án, khung đúng khi IoU >= 0,5)
+nhóm                      người  chưa train đúng  nhầm  B-V3 đúng  nhầm
+10 m                       1700              867   107       1153   163
+30 m                       1700              565    50        910    72
+50 m                       1785              261   179        609   189
+mọi khoảng cách 10-50 m    5185             1693   336       2672   424
+Số chuỗi: 60 | B-V3 tìm đúng nhiều hơn: 52 | bằng: 1 | ít hơn: 7
+Chuỗi đã dựng video:
+  Actor034_a30       người  85 | chưa train đúng  16, nhầm   0 | B-V3 đúng  75, nhầm   5
+  Actor034_a10       người  85 | chưa train đúng  27, nhầm   0 | B-V3 đúng  76, nhầm   6
+  Actor065_a30       người  85 | chưa train đúng  19, nhầm   0 | B-V3 đúng  68, nhầm   1
+  Actor034_a50       người  85 | chưa train đúng   2, nhầm   0 | B-V3 đúng  48, nhầm   2
+  Actor098_a50       người  85 | chưa train đúng  27, nhầm   0 | B-V3 đúng  72, nhầm   0
+  Actor066_a50       người  85 | chưa train đúng   9, nhầm   0 | B-V3 đúng  50, nhầm   9
+  Actor075_a30       người  85 | chưa train đúng  32, nhầm   2 | B-V3 đúng   4, nhầm   0
+  Actor075_a50       người  85 | chưa train đúng  13, nhầm  85 | B-V3 đúng   1, nhầm   0
