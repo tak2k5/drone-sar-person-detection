@@ -34,7 +34,7 @@ the notebooks if a link does not open):
 | `fa26-joint` | ForestPersons + NOMAD, one label format, splits kept | `01c_build_joint_v5` |
 | `fa26-labels-v4` | clean labels after the logged fixes | `02c_prepare_labels_cpu_v5` |
 | Output of notebook 09 | empty forest frames (TN) | `09-cham-1920` |
-| Output of notebook 15 / 25 / 41 | pasted people dan-2 / dan-4 / dan-4nb | `05_augmentation_and_synthetic/` |
-| Output of notebook 45 / 47 | synthetic training images syn-1 / synb | `05_augmentation_and_synthetic/` |
+| Output of notebook 15 / 25 / 41 | pasted people dan-2 / dan-4 / dan-4nb | `data/05_augmentation_and_synthetic/` |
+| Output of notebook 45 / 47 | synthetic training images syn-1 / synb | `data/05_augmentation_and_synthetic/` |
 
 The original list (Vietnamese, with all links) is in [`data/dataset_links_original.txt`](data/dataset_links_original.txt).
