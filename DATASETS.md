@@ -1,0 +1,40 @@
+# Datasets
+
+No image is stored in this repository. The training data come from public datasets; the label fixes are applied by
+code (`train/common_library/fa26_label_fixes.json`, `fa26_fp_audit.json`) and logged.
+
+## Public sources
+
+| Dataset | Use here | Where |
+|---|---|---|
+| ForestPersons (96,482 images, forest scenes, ground and low altitude) | train / val / test | https://huggingface.co/datasets/etri/ForestPersons |
+| NOMAD (100 actors filmed by drone at 10, 30, 50, 70, 90 m, visibility levels v10–v100) | train (70 actors) / val (10) / test (20), split by actor | link given by the NOMAD authors: https://drive.google.com/drive/folders/1zRiOzedR-PzO1bps5I1vb6jtVoQHFWzg |
+| HERIDAL (Kaggle copy of the Roboflow export, CC BY 4.0) | empty aerial backgrounds only (dan-4nb, synb) | Kaggle |
+| WiSARD, Okutama-Action | people cut-outs for pasting tests only, never trained on directly | official project pages |
+
+Please follow the license and terms of each dataset.
+
+## Synthetic set of the team
+
+2,500 drone renders of procedural forests with procedural people (Infinigen + MPFB/MakeHuman, Blender Cycles),
+1920 × 1080, cameras at 15/30/50/70 m, COCO and YOLO labels with visible and full masks and the occlusion ratio;
+2,361 usable. Used in branch B only by the fourth member of B-V3 (synthetic people pasted on real HERIDAL backgrounds).
+Kaggle dataset `drone_human_dataset`.
+
+## Kaggle datasets used by the notebooks
+
+Built by the staging notebooks in `data/` under the Kaggle account `tnganhkit` (they may be private; rebuild them with
+the notebooks if a link does not open):
+
+| Kaggle dataset / notebook output | Content | Built by |
+|---|---|---|
+| `fa26ai71-code` | shared code (`train/common_library/`) | upload |
+| `fa26-forestpersons` | ForestPersons resized to 1920, labels normalised | `fp-p3-1290` ×4, `merge-nomad` |
+| `fa26-nomad` (+ parts `a1-34`, `a35-67`, `a68-100`) | NOMAD resized to 1920, visibility by the midpoint rule | `01_stage_nomad_1_100_1290`, `merge-nomad` |
+| `fa26-joint` | ForestPersons + NOMAD, one label format, splits kept | `01c_build_joint_v5` |
+| `fa26-labels-v4` | clean labels after the logged fixes | `02c_prepare_labels_cpu_v5` |
+| Output of notebook 09 | empty forest frames (TN) | `09-cham-1920` |
+| Output of notebook 15 / 25 / 41 | pasted people dan-2 / dan-4 / dan-4nb | `05_augmentation_and_synthetic/` |
+| Output of notebook 45 / 47 | synthetic training images syn-1 / synb | `05_augmentation_and_synthetic/` |
+
+The original list (Vietnamese, with all links) is in [`data/dataset_links_original.txt`](data/dataset_links_original.txt).
