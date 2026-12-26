@@ -10,13 +10,13 @@ code (`train/common_library/fa26_label_fixes.json`, `fa26_fp_audit.json`) and lo
 | ForestPersons (96,482 images, forest scenes, ground and low altitude) | train / val / test | https://huggingface.co/datasets/etri/ForestPersons |
 | NOMAD (100 actors filmed by drone at 10, 30, 50, 70, 90 m, visibility levels v10–v100) | train (70 actors) / val (10) / test (20), split by actor | link given by the NOMAD authors: https://drive.google.com/drive/folders/1zRiOzedR-PzO1bps5I1vb6jtVoQHFWzg |
 | HERIDAL (Kaggle copy of the Roboflow export, CC BY 4.0) | empty aerial backgrounds only (dan-4nb, synb) | Kaggle |
-| WiSARD, Okutama-Action | people cut-outs for pasting tests only, never trained on directly | official project pages |
+| WiSARD, Okutama-Action | people cut-outs for pasting tests only (notebooks 27, 28, 37, 38, 41o; none of B-V1 to B-V3 uses them); Okutama-Action also gives demo videos (notebooks 62, 65, 70) | official project pages |
 
 Please follow the license and terms of each dataset.
 
 ## Synthetic set of the team
 
-2,500 drone renders of procedural forests with procedural people (Infinigen + MPFB/MakeHuman, Blender Cycles),
+Made by Nguyen Duc Manh. 2,500 drone renders of procedural forests with procedural people (Infinigen + MPFB/MakeHuman, Blender Cycles),
 1920 × 1080, cameras at 15/30/50/70 m, COCO and YOLO labels with visible and full masks and the occlusion ratio;
 2,361 usable. Used in branch B only by the fourth member of B-V3 (synthetic people pasted on real HERIDAL backgrounds).
 Kaggle dataset `drone_human_dataset`.
