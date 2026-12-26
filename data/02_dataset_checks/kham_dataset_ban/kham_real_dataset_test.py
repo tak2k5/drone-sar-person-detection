@@ -1,4 +1,4 @@
-# Khám dataset tập test của bạn trên Kaggle (dán vào một ô notebook Kaggle đã Add Input "real-dataset-test", không cần GPU).
+# Team real dataset, used by the baselines (YOLOv11n, DINO): khám tập test trên Kaggle (dán vào một ô notebook Kaggle đã Add Input "real-dataset-test", không cần GPU).
 # In báo cáo và ghi /kaggle/working/kham_test.zip (metadata nhỏ + báo cáo, không có ảnh) để gửi Claude.
 import glob, json, os, zipfile, hashlib, collections
 from pathlib import Path

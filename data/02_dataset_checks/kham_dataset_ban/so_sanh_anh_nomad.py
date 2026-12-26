@@ -1,5 +1,5 @@
-# So sánh cùng một khung NOMAD ở dataset của Kiet và của bạn (Kaggle, Input: fa26-nomad + real-dataset-test; không cần GPU).
-# Ảnh test của bạn chỉ có actor 86-100, nên mặc định lấy một khung test; đổi NAME nếu muốn.
+# So sánh cùng một khung NOMAD ở dataset nhánh B và ở team real dataset, used by the baselines (Kaggle, Input: fa26-nomad + real-dataset-test; không cần GPU).
+# Ảnh test của team real dataset chỉ có actor 86-100, nên mặc định lấy một khung test; đổi NAME nếu muốn.
 import glob, os, tarfile
 import numpy as np
 from PIL import Image, JpegImagePlugin
