@@ -14,11 +14,16 @@ các thành viên khác.
 | Bài toán | một lớp (người), ảnh RGB từ drone và độ cao thấp |
 | Dữ liệu | ForestPersons + NOMAD (10–90 m), thêm ảnh synthetic của nhóm (Infinigen + MPFB) |
 | Mô hình | YOLO26l-P2 (25,7 triệu tham số, đầu dò bước 4), Ultralytics 8.4 |
-| Phiên bản | B-V1 (một mô hình) → B-V2 (ghép hai mô hình) → B-V3 (ghép bốn mô hình khác nhau, WBF) |
-| Điểm chính | NOMAD AP50 ở 10–50 m trên 20 người chưa từng thấy khi train: **52,5 → 55,6 → 59,7** |
+| Quá trình phát triển | một quá trình gồm ba bước: B-V1 (một mô hình) → B-V2 (ghép hai mô hình) → B-V3 (ghép bốn mô hình khác nhau, WBF), đầy đủ nhất |
+| Điểm chính | NOMAD AP50 ở 10–50 m trên 20 người chưa từng thấy khi train: **40,9** (YOLO26l làm sẵn) **→ 52,5 → 55,6 → 59,7** |
 | Tính toán | Kaggle, 2 × T4; lịch sử train lưu trên Weights & Biases |
 
 > Video giới thiệu: *sẽ cập nhật link* (YouTube, đang biên tập).
+
+**Câu hỏi nghiên cứu.** Dạy mô hình với sự hỗ trợ của ảnh nhân tạo có giúp tìm người từ ảnh drone tốt hơn không?
+**Trả lời: một phần.** Khi có thành viên dùng ảnh nhân tạo, AP50 ở 70–90 m tăng từ 20,9 lên 22,6; ở 10–50 m gần như không
+đổi (59,4 → 59,7), và chưa thấy lợi rõ với người bị che nhiều. Mỗi cách chỉ được train một lần nên cần thêm lần chạy để
+khẳng định. Train trên ảnh drone thật có tác dụng lớn nhất: +18,8 AP50 ở 10–50 m so với YOLO26l làm sẵn.
 
 ![Pipeline nhánh B](results/figures/pipeline_branch_b.png)
 
@@ -29,12 +34,15 @@ trên cả ảnh 1920. Số lấy từ báo cáo nhánh B của tôi (`docs/`, k
 
 | Tập test (%) | NOMAD AP | AP50 | AR | ForestPersons AP | AP50 | AR | **AP50 10–50 m** | Báo nhầm / 100 ảnh không người |
 |---|---|---|---|---|---|---|---|---|
-| YOLO26s, trọng số COCO, chưa train | 12,6 | 18,4 | – | 30,6 | 47,3 | – | – | – |
+| YOLO26l làm sẵn (mốc so sánh chính) | 17,7 | 26,0 | 29,9 | 35,0 | 52,8 | 45,2 | 40,9 | – |
+| YOLO26s làm sẵn | 12,6 | 18,4 | – | 30,6 | 47,3 | – | – | – |
 | B-V1 | 25,2 | 38,9 | 35,0 | 69,6 | 95,2 | 75,4 | 52,5 | 12 |
 | B-V2 | 27,1 | 41,3 | 38,5 | 69,8 | 95,3 | 75,5 | 55,6 | 15 |
 | **B-V3** | **28,4** | **45,5** | **40,2** | **70,5** | **96,4** | **76,3** | **59,7** | **8** |
 
-- Mỗi bước được kiểm bằng bootstrap ghép cặp theo 20 người test: B-V2 − B-V1 = +3,1 [1,1; 5,4] (P < 0,001),
+- "Làm sẵn" = trọng số COCO công khai, chưa train trên dữ liệu của tôi.
+- Mỗi bước được kiểm bằng bootstrap ghép cặp theo 20 người test: B-V3 − YOLO26l làm sẵn = +18,8 [11,5; 25,8]
+  (P < 0,001), B-V2 − B-V1 = +3,1 [1,1; 5,4] (P < 0,001),
   B-V3 − B-V2 = +4,2 [1,0; 7,3] (P = 0,003). Mỗi phiên bản được chốt bằng luật trên tập val trước khi chấm test
   (val 54,4 → 58,1 → 61,7).
 - Người ở xa và bị che nhiều vẫn là bài toán mở: ở 90 m B-V3 đạt 9,3 AP, người bị che nặng (v20) dưới 8 AP.
@@ -55,7 +63,8 @@ Toàn bộ số ở dạng máy đọc: [`results/test_results.json`](results/te
   640 px), bỏ sót người ở xa và bị che: test AP 24,1 và 26,0, dưới 10 AP từ 50 m. Ở 640 px người trung vị ở 50 m chỉ cao
   khoảng 5 px (15 px trong khung 1920 px).
 - **B-V1** giữ độ phân giải gốc: train trên ô cắt 960 × 960 từ khung 1920, test trên cả khung, thêm đầu dò bước 4 (P2)
-  để người cao 8–11 điểm ảnh vẫn phủ nhiều ô. Train 20 epoch từ trọng số COCO, thêm ảnh rừng không người và người dán
+  để người cao 8–11 điểm ảnh vẫn phủ nhiều ô (một lần chạy sau đó bỏ đầu dò này chưa cho thấy nó làm điểm tăng hay
+  giảm, Table 22 của báo cáo). Train 20 epoch từ trọng số COCO, thêm ảnh rừng không người và người dán
   (dan-2).
 - **B-V2** sửa điều lỗi của B-V1 cho thấy (ít người khác nhau): tinh chỉnh B-V1 6 epoch với người dán tốt hơn (dan-4)
   và người của tập val, hai lần với hai seed, rồi ghép bằng Weighted Boxes Fusion (WBF). Luật nhận dan-4 được viết
@@ -99,11 +108,10 @@ Trọng số cuối nằm ở [GitHub Release](../../releases) của repo (kèm 
 
 Mã kiểm tra: [`weights/CHECKSUMS.md`](weights/CHECKSUMS.md).
 
-## Kiểm tra thêm sau báo cáo
+## Mô hình làm sẵn trên cùng tập test
 
-Chạy sau khi thí nghiệm và phần chữ của báo cáo đã xong; nằm ở mục VI.1.4 và Phụ lục E của báo cáo, có ghi rõ như vậy.
-Mô hình chỉ có trọng số COCO, không train trên dữ liệu của tôi, chấm trên cùng tập test
-(`evaluation/pretrained_models_check/`):
+Chạy sau khi thí nghiệm đã xong và không dùng để chọn phiên bản nào (báo cáo mục VI.1.2, Table 13). Mô hình chỉ có
+trọng số COCO, không train trên dữ liệu của tôi (`evaluation/pretrained_models_check/`):
 
 | AP50 (%) | NOMAD 10–50 m | NOMAD mọi khoảng cách | ForestPersons |
 |---|---|---|---|

@@ -1,7 +1,7 @@
 # Extra checks with ready-made models
 
-Run in December 2026, after the experiments and the text of the report were finished. They are in Section VI.1.4 and
-Appendix E of the branch B report, and no version was chosen from them.
+Run in December 2026, after the experiments were finished. Their results are in Sections VI.1.2 and VI.2.2 of the
+branch B report (Tables 13, 15 and 16), and no version was chosen from them.
 
 | Notebook | What it does | Result file |
 |---|---|---|
@@ -13,7 +13,7 @@ Appendix E of the branch B report, and no version was chosen from them.
 ## Correction to notebook 77
 
 Notebook 77 counts 5,185 people. 92 of these boxes are ignore regions (crowd boxes), which the evaluator of the report
-does not count as people. Counted with the evaluator's rule (used in Table E2 of the report):
+does not count as people. Counted with the evaluator's rule:
 
 | Distance | People | Untrained: found | false boxes | B-V3: found | false boxes |
 |---|---|---|---|---|---|
@@ -21,5 +21,8 @@ does not count as people. Counted with the evaluator's rule (used in Table E2 of
 | 30 m | 1,697 | 565 | 50 | 910 | 72 |
 | 50 m | 1,696 | 261 | 179 | 585 | 189 |
 | 10-50 m | 5,093 | 1,693 | 336 | 2,648 | 424 |
+
+Table 16 of the report counts all systems again with one script, so its totals differ by one box: ready-made YOLO26l 1,693
+found and 337 false boxes, B-V3 2,647 found and 425 false boxes.
 
 The output files of the notebook are kept as they were written (5,185 people, B-V3 2,672 found).

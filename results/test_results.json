@@ -1,14 +1,16 @@
 {
-  "_source": "Main capstone report (25/12/2026 edition) and its branch-B-only edition in docs/. Test splits: NOMAD 20 unseen actors (8,471 images), ForestPersons test split. AP = AP50:95, pycocotools, whole 1920 px image.",
+  "_source": "Branch B report in docs/ (29/12/2026 edition). Test splits: NOMAD 20 unseen actors (8,471 images), ForestPersons test split. AP = AP50:95, pycocotools, whole 1920 px image.",
   "overall_test": {
     "columns": ["NOMAD AP", "NOMAD AP50", "NOMAD AR", "ForestPersons AP", "ForestPersons AP50", "ForestPersons AR", "NOMAD AP50 10-50 m", "False alarms per 100 empty frames"],
-    "YOLO26s COCO weights, not trained": [12.6, 18.4, null, 30.6, 47.3, null, null, null],
+    "YOLO26l ready-made (COCO weights)": [17.7, 26.0, 29.9, 35.0, 52.8, 45.2, 40.9, null],
+    "YOLO26s ready-made (COCO weights)": [12.6, 18.4, null, 30.6, 47.3, null, null, null],
     "B-V1": [25.2, 38.9, 35.0, 69.6, 95.2, 75.4, 52.5, 12],
     "B-V2": [27.1, 41.3, 38.5, 69.8, 95.3, 75.5, 55.6, 15],
     "B-V3": [28.4, 45.5, 40.2, 70.5, 96.4, 76.3, 59.7, 8]
   },
   "goal_metric_steps": {
     "metric": "NOMAD AP50 at 10-50 m, test, paired bootstrap over the 20 test actors (2,000 draws)",
+    "B-V3 minus ready-made YOLO26l": {"delta": 18.8, "ci95": [11.5, 25.8], "p": "< 0.001"},
     "B-V2 minus B-V1": {"delta": 3.1, "ci95": [1.1, 5.4], "p": "< 0.001"},
     "B-V3 minus B-V2": {"delta": 4.2, "ci95": [1.0, 7.3], "p": 0.003},
     "validation_goal_metric": {"B-V1": 54.4, "B-V2": 58.1, "B-V3": 61.7}

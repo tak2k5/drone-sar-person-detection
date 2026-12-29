@@ -14,11 +14,16 @@ deliverable, and the other members' work is not included.
 | Task | one class (person), RGB drone and low-altitude images |
 | Data | ForestPersons + NOMAD (10–90 m), plus the team's synthetic renders (Infinigen + MPFB) |
 | Model | YOLO26l-P2 (25.7 M weights, stride-4 head), Ultralytics 8.4 |
-| Versions | B-V1 (one model) → B-V2 (two models fused) → B-V3 (four different models fused, WBF) |
-| Main score | NOMAD AP50 at 10–50 m on 20 unseen test actors: **52.5 → 55.6 → 59.7** |
+| Development | one process in three steps: B-V1 (one model) → B-V2 (two models fused) → B-V3 (four different models fused, WBF), the most complete |
+| Main score | NOMAD AP50 at 10–50 m on 20 unseen test actors: **40.9** (ready-made YOLO26l) **→ 52.5 → 55.6 → 59.7** |
 | Compute | Kaggle, 2 × T4; training logged to Weights & Biases |
 
 > Demo video: *link coming soon* (YouTube, being edited).
+
+**Research question.** Does training a model with the support of synthetic images help it find people in drone images
+better? **Answer: partly.** With the synthetic member, AP50 at 70–90 m rises from 20.9 to 22.6; at 10–50 m it hardly
+changes (59.4 → 59.7), and there is no clear gain for heavily hidden people. Each setting was trained once, so more runs
+are needed to confirm this. Training on real drone images matters most: +18.8 AP50 at 10–50 m over the ready-made YOLO26l.
 
 ![Branch B pipeline](results/figures/pipeline_branch_b.png)
 
@@ -29,12 +34,15 @@ Test sets: NOMAD, 20 actors never seen in training (8,471 images), and the Fores
 
 | Test set (%) | NOMAD AP | AP50 | AR | ForestPersons AP | AP50 | AR | **AP50 10–50 m** | False alarms / 100 empty frames |
 |---|---|---|---|---|---|---|---|---|
-| YOLO26s, COCO weights, not trained | 12.6 | 18.4 | – | 30.6 | 47.3 | – | – | – |
+| YOLO26l, ready-made (main reference) | 17.7 | 26.0 | 29.9 | 35.0 | 52.8 | 45.2 | 40.9 | – |
+| YOLO26s, ready-made | 12.6 | 18.4 | – | 30.6 | 47.3 | – | – | – |
 | B-V1 | 25.2 | 38.9 | 35.0 | 69.6 | 95.2 | 75.4 | 52.5 | 12 |
 | B-V2 | 27.1 | 41.3 | 38.5 | 69.8 | 95.3 | 75.5 | 55.6 | 15 |
 | **B-V3** | **28.4** | **45.5** | **40.2** | **70.5** | **96.4** | **76.3** | **59.7** | **8** |
 
-- Each step is checked with a paired bootstrap over the 20 test actors: B-V2 − B-V1 = +3.1 [1.1, 5.4] (P < 0.001),
+- "Ready-made" = the public COCO weights, no training on our data.
+- Each step is checked with a paired bootstrap over the 20 test actors: B-V3 − ready-made YOLO26l = +18.8 [11.5, 25.8]
+  (P < 0.001), B-V2 − B-V1 = +3.1 [1.1, 5.4] (P < 0.001),
   B-V3 − B-V2 = +4.2 [1.0, 7.3] (P = 0.003). Every version was frozen by a rule on validation before its test score
   was computed (validation 54.4 → 58.1 → 61.7).
 - Far and hidden people stay the open problem: at 90 m B-V3 reaches 9.3 AP, and heavily hidden people (v20) stay below
@@ -56,7 +64,8 @@ All numbers in machine-readable form: [`results/test_results.json`](results/test
   (images shrunk to 640 px), miss far and hidden people: test AP 24.1 and 26.0, below 10 AP from 50 m. At 640 px the
   median person at 50 m is about 5 px tall (15 px in the 1920 px frame).
 - **B-V1** keeps the native resolution: 960 × 960 crops of the 1920 px frame for training, the whole frame at test, and a
-  stride-4 (P2) head, so an 8–11 px person still covers several cells. Trained 20 epochs from COCO weights with empty
+  stride-4 (P2) head, so an 8–11 px person still covers several cells (one later run without this head could not show
+  whether it raises or lowers the score, report Table 22). Trained 20 epochs from COCO weights with empty
   forest frames and pasted people (dan-2).
 - **B-V2** fixes what B-V1's errors showed (few distinct people): it fine-tunes B-V1 for 6 epochs with better pasted
   people (dan-4) and the validation actors, twice with two seeds, and fuses the pair with Weighted Boxes Fusion (WBF).
@@ -87,7 +96,7 @@ evaluation/
   kaggle_notebooks/         scoring, fusion, error analysis, verification of the three versions
   offline_analysis/         CPU scripts and result tables used by the report
   visibility_rescoring/     notebook 81: per-visibility scores re-computed with the report's rule
-  pretrained_models_check/  extra checks after the report (see below)
+  pretrained_models_check/  ready-made models on the same tests (see below)
 demo/                     video demo of B-V1/B-V2/B-V3, Gradio web app, frame extraction
 figures_code/             code of the report figures and architecture diagrams
 results/                  figures and result tables
@@ -129,11 +138,10 @@ The final weights are attached to the [GitHub Release](../../releases) of this r
 
 Checksums: [`weights/CHECKSUMS.md`](weights/CHECKSUMS.md).
 
-## Extra checks after the report
+## Ready-made models on the same tests
 
-Run after the experiments and the text of the report were finished; they are in Section VI.1.4 and Appendix E of the
-report, marked as such. Models with COCO weights only, no training on our data, scored on the same tests
-(`evaluation/pretrained_models_check/`):
+Made after the experiments and not used to choose any version (report Section VI.1.2, Table 13). Models with COCO weights
+only, no training on our data (`evaluation/pretrained_models_check/`):
 
 | AP50 (%) | NOMAD 10–50 m | NOMAD all | ForestPersons |
 |---|---|---|---|
