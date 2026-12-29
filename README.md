@@ -18,7 +18,7 @@ deliverable, and the other members' work is not included.
 | Main score | NOMAD AP50 at 10–50 m on 20 unseen test actors: **40.9** (ready-made YOLO26l) **→ 52.5 → 55.6 → 59.7** |
 | Compute | Kaggle, 2 × T4; training logged to Weights & Biases |
 
-> Demo video: *link coming soon* (YouTube, being edited).
+> **Video:** [introduction to branch B on YouTube](https://youtu.be/i8MHuYHN7t8) (32 min, in Vietnamese), with the demo before and after training.
 
 **Research question.** Does training a model with the support of synthetic images help it find people in drone images
 better? **Answer: partly.** With the synthetic member, AP50 at 70–90 m rises from 20.9 to 22.6; at 10–50 m it hardly
@@ -64,8 +64,8 @@ All numbers in machine-readable form: [`results/test_results.json`](results/test
   (images shrunk to 640 px), miss far and hidden people: test AP 24.1 and 26.0, below 10 AP from 50 m. At 640 px the
   median person at 50 m is about 5 px tall (15 px in the 1920 px frame).
 - **B-V1** keeps the native resolution: 960 × 960 crops of the 1920 px frame for training, the whole frame at test, and a
-  stride-4 (P2) head, so an 8–11 px person still covers several cells (one later run without this head could not show
-  whether it raises or lowers the score, report Table 22). Trained 20 epochs from COCO weights with empty
+  stride-4 (P2) head, so an 8–11 px person still covers several cells ([one later run without this head](train/ablation_without_p2/)
+  could not show whether it raises or lowers the score, report Table 22). Trained 20 epochs from COCO weights with empty
   forest frames and pasted people (dan-2).
 - **B-V2** fixes what B-V1's errors showed (few distinct people): it fine-tunes B-V1 for 6 epochs with better pasted
   people (dan-4) and the validation actors, twice with two seeds, and fuses the pair with Weighted Boxes Fusion (WBF).
@@ -92,12 +92,14 @@ train/
   common_library/           shared code loaded by every notebook (Kaggle dataset fa26ai71-code)
   b_v1/  b_v2/  b_v3/       training notebooks of the official runs of each version
   dino_reference/           DINO-R50 with the same recipes
+  ablation_without_p2/      notebook 85: the recipe of B-V1 without the P2 head
 evaluation/
   kaggle_notebooks/         scoring, fusion, error analysis, verification of the three versions
   offline_analysis/         CPU scripts and result tables used by the report
   visibility_rescoring/     notebook 81: per-visibility scores re-computed with the report's rule
   pretrained_models_check/  ready-made models on the same tests (see below)
 demo/                     video demo of B-V1/B-V2/B-V3, Gradio web app, frame extraction
+  89_demo_bon_buoc.ipynb    the app of the video: ready-made YOLO26l next to B-V3 (counts in results_89/)
 figures_code/             code of the report figures and architecture diagrams
 results/                  figures and result tables
 docs/                     branch B report and slides (PDF; not the official team report)

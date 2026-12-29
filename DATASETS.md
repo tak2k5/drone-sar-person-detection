@@ -10,6 +10,7 @@ code (`train/common_library/fa26_label_fixes.json`, `fa26_fp_audit.json`) and lo
 | ForestPersons (96,482 images, forest scenes, ground and low altitude) | train / val / test | https://huggingface.co/datasets/etri/ForestPersons |
 | NOMAD (100 actors filmed by drone at 10, 30, 50, 70, 90 m, visibility levels v10–v100) | train (70 actors) / val (10) / test (20), split by actor | link given by the NOMAD authors: https://drive.google.com/drive/folders/1zRiOzedR-PzO1bps5I1vb6jtVoQHFWzg |
 | HERIDAL (Kaggle copy of the Roboflow export, CC BY 4.0) | empty aerial backgrounds only (dan-4nb, synb) | Kaggle |
+| SARD (Sambolek and Ivašić-Kos, CC BY 4.0) | two demo clips of 24 images (notebook 89); not used for training or scoring | https://zenodo.org/records/24034563 |
 | WiSARD, Okutama-Action | people cut-outs for pasting tests only (notebooks 27, 28, 37, 38, 41o; none of B-V1 to B-V3 uses them); Okutama-Action also gives demo videos (notebooks 62, 65, 70) | official project pages |
 
 Please follow the license and terms of each dataset.
