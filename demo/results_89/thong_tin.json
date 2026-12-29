@@ -1,0 +1,11 @@
+{
+ "may": "Tesla T4 x 2",
+ "thu": false,
+ "torch": "2.11.0+cu130",
+ "ultralytics": "8.4.182",
+ "gradio": "5.49.1",
+ "imgsz": 1920,
+ "nguong": 0.25,
+ "md5_nomad": "631c4693da4c010b0f414c5e78170c73",
+ "luc": "2026-12-28 10:39 UTC"
+}
