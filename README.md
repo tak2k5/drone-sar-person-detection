@@ -7,7 +7,7 @@ hidden by trees: in the 1920 px frame the median person is about 15 px tall at 5
 project FA26AI71 (*Human Detection for Drones Robust to Environmental Occlusion via Procedural Synthetic Data*):
 a large YOLO26l-P2 detector trained on full-resolution frames. **The proposed method in this repository is my own
 (Tuong Anh Kiet)**: I designed, trained and evaluated it within the team project. It is not the team's final
-deliverable, and the other members' work is not included.
+deliverable. The other members' work is not included; the parts I use are [credited and summarised below](#work-of-other-members-used-here).
 
 | | |
 |---|---|
@@ -65,7 +65,7 @@ All numbers in machine-readable form: [`results/test_results.json`](results/test
   median person at 50 m is about 5 px tall (15 px in the 1920 px frame).
 - **B-V1** keeps the native resolution: 960 × 960 crops of the 1920 px frame for training, the whole frame at test, and a
   stride-4 (P2) head, so an 8–11 px person still covers several cells ([one later run without this head](train/ablation_without_p2/)
-  could not show whether it raises or lowers the score, report Table 22). Trained 20 epochs from COCO weights with empty
+  could not show whether it raises or lowers the score, report Table 21). Trained 20 epochs from COCO weights with empty
   forest frames and pasted people (dan-2).
 - **B-V2** fixes what B-V1's errors showed (few distinct people): it fine-tunes B-V1 for 6 epochs with better pasted
   people (dan-4) and the validation actors, twice with two seeds, and fuses the pair with Weighted Boxes Fusion (WBF).
@@ -140,9 +140,23 @@ The final weights are attached to the [GitHub Release](../../releases) of this r
 
 Checksums: [`weights/CHECKSUMS.md`](weights/CHECKSUMS.md).
 
+## Work of other members used here
+
+This work is not mine; it is only summarised. Details belong to its authors.
+
+| Part | Made by | Technology | In short |
+|---|---|---|---|
+| Synthetic images | Nguyen Duc Manh | Infinigen, MPFB with MakeHuman, Blender | a forest is generated, human models are placed in it, and the scene is rendered from drone height together with its labels; only member 4 of B-V3 uses them |
+| Two baselines | Quach Gia Phuc | YOLOv11n (Ultralytics), DINO (detrex) | trained once each with the protocol of the ForestPersons paper; only their test results are used here, as a starting point |
+| Demonstration application of the team | Nguyen Duc Manh | web application and inference server in one container | shows the boxes on a live picture or a recorded video; not in this repository (the apps in `demo/` are mine) |
+
+![Example of the synthetic data](results/figures/synthetic_example.jpg)
+
+*Example of the synthetic data (made by Nguyen Duc Manh): a rendered forest scene with two people, enlarged in the corner, and two human models.*
+
 ## Ready-made models on the same tests
 
-Made after the experiments and not used to choose any version (report Section VI.1.2, Table 13). Models with COCO weights
+Made after the experiments and not used to choose any version (report Section VI.1.2, Table 12). Models with COCO weights
 only, no training on our data (`evaluation/pretrained_models_check/`):
 
 | AP50 (%) | NOMAD 10–50 m | NOMAD all | ForestPersons |

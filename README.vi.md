@@ -7,7 +7,7 @@ px, người ở mức trung vị cao khoảng 15 px ở 50 m và 8 đến 9 px 
 (*Human Detection for Drones Robust to Environmental Occlusion via Procedural Synthetic Data*): mô hình YOLO26l-P2 cỡ
 lớn, train trên khung hình độ phân giải gốc. **Giải pháp đề xuất trong repo này là của riêng tôi (Tưởng Anh Kiệt)**:
 tôi thiết kế, train và đánh giá trong khuôn khổ dự án nhóm. Đây không phải bản chốt của nhóm, và không gồm phần việc của
-các thành viên khác.
+các thành viên khác; những phần tôi có dùng được [ghi tên và tóm tắt bên dưới](#phần-của-thành-viên-khác-có-dùng-ở-đây).
 
 | | |
 |---|---|
@@ -64,7 +64,7 @@ Toàn bộ số ở dạng máy đọc: [`results/test_results.json`](results/te
   khoảng 5 px (15 px trong khung 1920 px).
 - **B-V1** giữ độ phân giải gốc: train trên ô cắt 960 × 960 từ khung 1920, test trên cả khung, thêm đầu dò bước 4 (P2)
   để người cao 8–11 điểm ảnh vẫn phủ nhiều ô ([một lần chạy sau đó bỏ đầu dò này](train/ablation_without_p2/)
-  chưa cho thấy nó làm điểm tăng hay giảm, Table 22 của báo cáo). Train 20 epoch từ trọng số COCO, thêm ảnh rừng không người và người dán
+  chưa cho thấy nó làm điểm tăng hay giảm, Table 21 của báo cáo). Train 20 epoch từ trọng số COCO, thêm ảnh rừng không người và người dán
   (dan-2).
 - **B-V2** sửa điều lỗi của B-V1 cho thấy (ít người khác nhau): tinh chỉnh B-V1 6 epoch với người dán tốt hơn (dan-4)
   và người của tập val, hai lần với hai seed, rồi ghép bằng Weighted Boxes Fusion (WBF). Luật nhận dan-4 được viết
@@ -108,9 +108,23 @@ Trọng số cuối nằm ở [GitHub Release](../../releases) của repo (kèm 
 
 Mã kiểm tra: [`weights/CHECKSUMS.md`](weights/CHECKSUMS.md).
 
+## Phần của thành viên khác có dùng ở đây
+
+Đây không phải phần tôi làm nên chỉ tóm tắt; chi tiết thuộc về người thực hiện.
+
+| Phần | Người làm | Công nghệ | Tóm tắt |
+|---|---|---|---|
+| Ảnh nhân tạo | Nguyễn Đức Mạnh | Infinigen, MPFB với MakeHuman, Blender | sinh cảnh rừng, đặt mô hình người vào, rồi kết xuất từ độ cao drone kèm nhãn; chỉ thành viên 4 của B-V3 dùng |
+| Hai baseline | Quách Gia Phúc | YOLOv11n (Ultralytics), DINO (detrex) | mỗi mô hình train một lần theo giao thức của bài báo ForestPersons; ở đây chỉ dùng kết quả test làm điểm xuất phát |
+| Ứng dụng demo của nhóm | Nguyễn Đức Mạnh | ứng dụng web và máy chủ suy luận trong một container | hiện khung người trên hình trực tiếp hoặc video quay sẵn; không có trong repo này (các ứng dụng trong `demo/` là của tôi) |
+
+![Ví dụ ảnh nhân tạo](results/figures/synthetic_example.jpg)
+
+*Ví dụ dữ liệu nhân tạo (Nguyễn Đức Mạnh làm): một cảnh rừng kết xuất có hai người, phóng to ở góc, và hai mô hình người.*
+
 ## Mô hình làm sẵn trên cùng tập test
 
-Chạy sau khi thí nghiệm đã xong và không dùng để chọn phiên bản nào (báo cáo mục VI.1.2, Table 13). Mô hình chỉ có
+Chạy sau khi thí nghiệm đã xong và không dùng để chọn phiên bản nào (báo cáo mục VI.1.2, Table 12). Mô hình chỉ có
 trọng số COCO, không train trên dữ liệu của tôi (`evaluation/pretrained_models_check/`):
 
 | AP50 (%) | NOMAD 10–50 m | NOMAD mọi khoảng cách | ForestPersons |

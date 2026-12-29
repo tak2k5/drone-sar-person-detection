@@ -17,10 +17,12 @@ Please follow the license and terms of each dataset.
 
 ## Synthetic set of the team
 
-Made by Nguyen Duc Manh. 2,500 drone renders of procedural forests with procedural people (Infinigen + MPFB/MakeHuman, Blender Cycles),
-1920 × 1080, cameras at 15/30/50/70 m, COCO and YOLO labels with visible and full masks and the occlusion ratio;
-2,361 usable. Used in branch B only by the fourth member of B-V3 (synthetic people pasted on real HERIDAL backgrounds).
-Kaggle dataset `drone_human_dataset`.
+Made by Nguyen Duc Manh, not by me; only summarised here. **Technology:** Infinigen for the forest, MPFB with MakeHuman for
+the people, Blender for rendering. **In short:** a forest is generated, human models are placed in it, and the scene is
+rendered from drone height together with its labels. **Use in branch B:** 2,361 usable images (1920 × 1080, 15–70 m), only
+for the fourth member of B-V3 (synthetic people pasted on real HERIDAL backgrounds). Kaggle dataset `drone_human_dataset`.
+
+![Example of the synthetic data](results/figures/synthetic_example.jpg)
 
 ## Kaggle datasets used by the notebooks
 
