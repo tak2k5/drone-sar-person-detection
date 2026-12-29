@@ -103,7 +103,7 @@ demo/                     video demo of B-V1/B-V2/B-V3, Gradio web app, frame ex
   89_demo_bon_buoc.ipynb    the app of the video: ready-made YOLO26l next to B-V3 (counts in results_89/)
 figures_code/             code of the report figures and architecture diagrams
 results/                  figures and result tables
-docs/                     branch B report and slides (PDF; not the official team report)
+docs/                     report and slides for branch B, carried out by Tuong Anh Kiet (PDF; not the official team report)
 DATASETS.md               where to get the data
 ```
 
