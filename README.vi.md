@@ -7,12 +7,12 @@ px, người ở mức trung vị cao khoảng 15 px ở 50 m và 8 đến 9 px 
 (*Human Detection for Drones Robust to Environmental Occlusion via Procedural Synthetic Data*): mô hình YOLO26l-P2 cỡ
 lớn, train trên khung hình độ phân giải gốc. **Giải pháp đề xuất trong repo này là của riêng tôi (Tưởng Anh Kiệt)**:
 tôi thiết kế, train và đánh giá trong khuôn khổ dự án nhóm. Đây không phải bản chốt của nhóm, và không gồm phần việc của
-các thành viên khác; những phần tôi có dùng được [ghi tên và tóm tắt bên dưới](#phần-của-thành-viên-khác-có-dùng-ở-đây).
+các thành viên khác; phần duy nhất tôi có dùng, ảnh nhân tạo, được [ghi nguồn bên dưới](#ảnh-nhân-tạo).
 
 | | |
 |---|---|
 | Bài toán | một lớp (người), ảnh RGB từ drone và độ cao thấp |
-| Dữ liệu | ForestPersons + NOMAD (10–90 m), thêm ảnh synthetic của nhóm (Infinigen + MPFB) |
+| Dữ liệu | ForestPersons + NOMAD (10–90 m), thêm ảnh nhân tạo ([nguồn](#ảnh-nhân-tạo)) |
 | Mô hình | YOLO26l-P2 (25,7 triệu tham số, đầu dò bước 4), Ultralytics 8.4 |
 | Quá trình phát triển | một quá trình gồm ba bước: B-V1 (một mô hình) → B-V2 (ghép hai mô hình) → B-V3 (ghép bốn mô hình khác nhau, WBF), đầy đủ nhất |
 | Điểm chính | NOMAD AP50 ở 10–50 m trên 20 người chưa từng thấy khi train: **40,9** (YOLO26l làm sẵn) **→ 52,5 → 55,6 → 59,7** |
@@ -35,7 +35,7 @@ trên cả ảnh 1920. Số lấy từ báo cáo nhánh B của tôi (`docs/`, k
 | Tập test (%) | NOMAD AP | AP50 | AR | ForestPersons AP | AP50 | AR | **AP50 10–50 m** | Báo nhầm / 100 ảnh không người |
 |---|---|---|---|---|---|---|---|---|
 | YOLO26l làm sẵn (mốc so sánh chính) | 17,7 | 26,0 | 29,9 | 35,0 | 52,8 | 45,2 | 40,9 | – |
-| YOLO26s làm sẵn | 12,6 | 18,4 | – | 30,6 | 47,3 | – | – | – |
+| YOLO26s làm sẵn | 13,3 | 19,2 | 25,7 | 30,4 | 46,9 | 41,8 | 33,4 | – |
 | B-V1 | 25,2 | 38,9 | 35,0 | 69,6 | 95,2 | 75,4 | 52,5 | 12 |
 | B-V2 | 27,1 | 41,3 | 38,5 | 69,8 | 95,3 | 75,5 | 55,6 | 15 |
 | **B-V3** | **28,4** | **45,5** | **40,2** | **70,5** | **96,4** | **76,3** | **59,7** | **8** |
@@ -43,15 +43,15 @@ trên cả ảnh 1920. Số lấy từ báo cáo nhánh B của tôi (`docs/`, k
 - "Làm sẵn" = trọng số COCO công khai, chưa train trên dữ liệu của tôi.
 - Mỗi bước được kiểm bằng bootstrap ghép cặp theo 20 người test: B-V3 − YOLO26l làm sẵn = +18,8 [11,5; 25,8]
   (P < 0,001), B-V2 − B-V1 = +3,1 [1,1; 5,4] (P < 0,001),
-  B-V3 − B-V2 = +4,2 [1,0; 7,3] (P = 0,003). Mỗi phiên bản được chốt bằng luật trên tập val trước khi chấm test
-  (val 54,4 → 58,1 → 61,7).
-- Người ở xa và bị che nhiều vẫn là bài toán mở: ở 90 m B-V3 đạt 9,3 AP, người bị che nặng (v20) dưới 8 AP.
+  B-V3 − B-V2 = +4,2 [1,0; 7,3] (P = 0,003). Mỗi phiên bản được chọn trên tập val (54,4 → 58,1 → 61,7) và chốt
+  trước khi tính điểm test của chính nó. Các bước chưa theo đúng quy trình được nêu trong báo cáo (VI.3.3).
+- Người ở xa và bị che nhiều vẫn là bài toán mở: ở 90 m B-V3 đạt 21,2 AP50, người bị che nặng (v20) đạt 14,2 AP50.
 - DINO-R50 train cùng công thức dữ liệu trong 1,2 đến 1,7 epoch (YOLO: 6 đến 20): ngang YOLO với công thức V1, V2; thấp
   hơn 5,1 AP50 với V3 ([−8,5; −1,6]). Khi cả hai cùng dùng công thức ngắn đó, DINO hơn khoảng 21 điểm, với thời gian GPU
-  mỗi lượt dữ liệu gấp khoảng 8,5 lần.
+  mỗi lượt dữ liệu gấp khoảng 8,5 lần (cùng ô cắt 640 px).
 - Tốc độ trên một T4 (FP16, có lượt ảnh lật), mỗi khung 1920: 0,20 s (B-V1), 0,42 s (B-V2), 0,89 s (B-V3).
 
-![Test AP theo khoảng cách và mức che](results/figures/test_ap_by_distance_and_visibility.png)
+![Test AP50 theo khoảng cách và mức che](results/figures/test_ap50_by_distance_and_visibility.png)
 
 Toàn bộ số ở dạng máy đọc: [`results/test_results.json`](results/test_results.json).
 
@@ -59,18 +59,18 @@ Toàn bộ số ở dạng máy đọc: [`results/test_results.json`](results/te
 
 ![Vì sao có nhánh B](results/figures/why_branch_b.png)
 
-- **Điểm xuất phát.** Hai baseline của bài báo, YOLOv11n và DINO, do Quách Gia Phúc train trong dự án nhóm theo giao thức ForestPersons (thu ảnh về
-  640 px), bỏ sót người ở xa và bị che: test AP 24,1 và 26,0, dưới 10 AP từ 50 m. Ở 640 px người trung vị ở 50 m chỉ cao
-  khoảng 5 px (15 px trong khung 1920 px).
+- **Điểm xuất phát.** YOLO26l làm sẵn tìm được người ở gần nhưng bỏ sót người ở xa và bị che: test AP50 giảm từ 60,3 ở
+  10 m xuống 18,6 ở 50 m và 2,2 ở 90 m, còn nhóm bị che nhiều nhất (v20) chỉ 2,9. Người trung vị ở 50 m cao 15 px trong
+  khung 1920 px, và chỉ còn 5 px nếu thu khung về 640 px.
 - **B-V1** giữ độ phân giải gốc: train trên ô cắt 960 × 960 từ khung 1920, test trên cả khung, thêm đầu dò bước 4 (P2)
   để người cao 8–11 điểm ảnh vẫn phủ nhiều ô ([một lần chạy sau đó bỏ đầu dò này](train/ablation_without_p2/)
-  chưa cho thấy nó làm điểm tăng hay giảm, Table 21 của báo cáo). Train 20 epoch từ trọng số COCO, thêm ảnh rừng không người và người dán
+  chưa cho thấy nó làm điểm tăng hay giảm, Table 20 của báo cáo). Train 20 epoch từ trọng số COCO, thêm ảnh rừng không người và người dán
   (dan-2).
 - **B-V2** sửa điều lỗi của B-V1 cho thấy (ít người khác nhau): tinh chỉnh B-V1 6 epoch với người dán tốt hơn (dan-4)
   và người của tập val, hai lần với hai seed, rồi ghép bằng Weighted Boxes Fusion (WBF). Luật nhận dan-4 được viết
-  trước khi có bất kỳ số nào của dan-4.
+  trước khi có bất kỳ số nào của dan-4; một điều kiện (báo nhầm ở 70–90 m) không đạt và được bỏ sau đó, vì mục tiêu là 10–50 m.
 - **B-V3** chống học thuộc 70 người train: bốn mô hình train từ COCO, mỗi mô hình có tầng thích nghi ngữ cảnh và một kỹ
-  thuật riêng (ít khung NOMAD hơn mỗi epoch, MixStyle, nền mới từ HERIDAL, người synthetic từ ảnh render của nhóm), lấy
+  thuật riêng (ít khung NOMAD hơn mỗi epoch, MixStyle, nền mới từ HERIDAL, người synthetic), lấy
   trung bình trọng số (SWA) ở thành viên 1, 3 và 4, ghép bằng WBF. Thành viên được chọn chỉ dựa trên tập val.
 
 ![B-V3](results/figures/b_v3_four_members.png)
@@ -108,23 +108,29 @@ Trọng số cuối nằm ở [GitHub Release](../../releases) của repo (kèm 
 
 Mã kiểm tra: [`weights/CHECKSUMS.md`](weights/CHECKSUMS.md).
 
-## Phần của thành viên khác có dùng ở đây
+## Ảnh nhân tạo
 
-Đây không phải phần tôi làm nên chỉ tóm tắt; chi tiết thuộc về người thực hiện.
-
-| Phần | Người làm | Công nghệ | Tóm tắt |
-|---|---|---|---|
-| Ảnh nhân tạo | Nguyễn Đức Mạnh | Infinigen, MPFB với MakeHuman, Blender | sinh cảnh rừng, đặt mô hình người vào, rồi kết xuất từ độ cao drone kèm nhãn; chỉ thành viên 4 của B-V3 dùng |
-| Hai baseline | Quách Gia Phúc | YOLOv11n (Ultralytics), DINO (detrex) | mỗi mô hình train một lần theo giao thức của bài báo ForestPersons; ở đây chỉ dùng kết quả test làm điểm xuất phát |
-| Ứng dụng demo của nhóm | Nguyễn Đức Mạnh | ứng dụng web và máy chủ suy luận trong một container | hiện khung người trên hình trực tiếp hoặc video quay sẵn; không có trong repo này (các ứng dụng trong `demo/` là của tôi) |
+Do một thành viên khác của nhóm, Nguyễn Đức Mạnh, làm, không phải tôi; ở đây chỉ tóm tắt. **Công nghệ:** Infinigen cho
+cảnh rừng, MPFB với MakeHuman cho người, Blender để kết xuất. **Tóm tắt:** sinh cảnh rừng, đặt mô hình người vào, rồi kết
+xuất từ độ cao drone kèm nhãn. Chỉ thành viên 4 của B-V3 dùng ảnh này.
 
 ![Ví dụ ảnh nhân tạo](results/figures/synthetic_example.jpg)
 
-*Ví dụ dữ liệu nhân tạo (Nguyễn Đức Mạnh làm): một cảnh rừng kết xuất có hai người, phóng to ở góc, và hai mô hình người.*
+*Ví dụ (Nguyễn Đức Mạnh làm): một cảnh rừng kết xuất có hai người, phóng to ở góc, và hai mô hình người.
+Ảnh dùng để train chỉ có một người mỗi ảnh.*
+
+## Ứng dụng demo
+
+Trang web tôi làm bằng Gradio (`demo/89_demo_bon_buoc.ipynb`): chọn video, chọn hai hệ và tham số, rồi so kết quả từng
+khung hình.
+
+![Ứng dụng demo](results/figures/demo_app.jpg)
+
+*Một đoạn NOMAD test ở 30 m: YOLO26l làm sẵn đúng 16 trên 85 khung, B-V3 đúng 75.*
 
 ## Mô hình làm sẵn trên cùng tập test
 
-Chạy sau khi thí nghiệm đã xong và không dùng để chọn phiên bản nào (báo cáo mục VI.1.2, Table 12). Mô hình chỉ có
+Chạy sau khi thí nghiệm đã xong và không dùng để chọn phiên bản nào (báo cáo mục VI.1, Table 11). Mô hình chỉ có
 trọng số COCO, không train trên dữ liệu của tôi (`evaluation/pretrained_models_check/`):
 
 | AP50 (%) | NOMAD 10–50 m | NOMAD mọi khoảng cách | ForestPersons |
@@ -140,8 +146,7 @@ trọng số COCO, không train trên dữ liệu của tôi (`evaluation/pretra
 
 Trên ảnh drone 10–50 m YOLO26l cao hơn hai mô hình cùng cỡ l (+4,5 [1,0; 7,9] so với YOLOv8l, +4,8 [2,0; 7,6] so với YOLO11l), nhưng trên
 ForestPersons YOLOv8l cao hơn. Việc chọn YOLO26 có trước lần kiểm tra này. Cỡ lớn nhất (x) có
-điểm cao nhất nhưng không được train vì chi phí. Ở đây khung dưới 0,005 bị bỏ, nên
-YOLO26s được 46,9 trên ForestPersons, thay vì 47,3 như bảng kết quả ở trên.
+điểm cao nhất nhưng không được train vì chi phí.
 
 ## Dự án và nhóm
 

@@ -7,12 +7,12 @@ hidden by trees: in the 1920 px frame the median person is about 15 px tall at 5
 project FA26AI71 (*Human Detection for Drones Robust to Environmental Occlusion via Procedural Synthetic Data*):
 a large YOLO26l-P2 detector trained on full-resolution frames. **The proposed method in this repository is my own
 (Tuong Anh Kiet)**: I designed, trained and evaluated it within the team project. It is not the team's final
-deliverable. The other members' work is not included; the parts I use are [credited and summarised below](#work-of-other-members-used-here).
+deliverable. The other members' work is not included; the one input I use, the synthetic images, is [credited below](#the-synthetic-images).
 
 | | |
 |---|---|
 | Task | one class (person), RGB drone and low-altitude images |
-| Data | ForestPersons + NOMAD (10–90 m), plus the team's synthetic renders (Infinigen + MPFB) |
+| Data | ForestPersons + NOMAD (10–90 m), plus synthetic images ([credit](#the-synthetic-images)) |
 | Model | YOLO26l-P2 (25.7 M weights, stride-4 head), Ultralytics 8.4 |
 | Development | one process in three steps: B-V1 (one model) → B-V2 (two models fused) → B-V3 (four different models fused, WBF), the most complete |
 | Main score | NOMAD AP50 at 10–50 m on 20 unseen test actors: **40.9** (ready-made YOLO26l) **→ 52.5 → 55.6 → 59.7** |
@@ -35,7 +35,7 @@ Test sets: NOMAD, 20 actors never seen in training (8,471 images), and the Fores
 | Test set (%) | NOMAD AP | AP50 | AR | ForestPersons AP | AP50 | AR | **AP50 10–50 m** | False alarms / 100 empty frames |
 |---|---|---|---|---|---|---|---|---|
 | YOLO26l, ready-made (main reference) | 17.7 | 26.0 | 29.9 | 35.0 | 52.8 | 45.2 | 40.9 | – |
-| YOLO26s, ready-made | 12.6 | 18.4 | – | 30.6 | 47.3 | – | – | – |
+| YOLO26s, ready-made | 13.3 | 19.2 | 25.7 | 30.4 | 46.9 | 41.8 | 33.4 | – |
 | B-V1 | 25.2 | 38.9 | 35.0 | 69.6 | 95.2 | 75.4 | 52.5 | 12 |
 | B-V2 | 27.1 | 41.3 | 38.5 | 69.8 | 95.3 | 75.5 | 55.6 | 15 |
 | **B-V3** | **28.4** | **45.5** | **40.2** | **70.5** | **96.4** | **76.3** | **59.7** | **8** |
@@ -43,16 +43,16 @@ Test sets: NOMAD, 20 actors never seen in training (8,471 images), and the Fores
 - "Ready-made" = the public COCO weights, no training on our data.
 - Each step is checked with a paired bootstrap over the 20 test actors: B-V3 − ready-made YOLO26l = +18.8 [11.5, 25.8]
   (P < 0.001), B-V2 − B-V1 = +3.1 [1.1, 5.4] (P < 0.001),
-  B-V3 − B-V2 = +4.2 [1.0, 7.3] (P = 0.003). Every version was frozen by a rule on validation before its test score
-  was computed (validation 54.4 → 58.1 → 61.7).
-- Far and hidden people stay the open problem: at 90 m B-V3 reaches 9.3 AP, and heavily hidden people (v20) stay below
-  8 AP.
+  B-V3 − B-V2 = +4.2 [1.0, 7.3] (P = 0.003). Every version was chosen on validation (54.4 → 58.1 → 61.7) and frozen
+  before its own test score was computed. The steps that did not follow the protocol fully are listed in the report (VI.3.3).
+- Far and hidden people stay the open problem: at 90 m B-V3 reaches 21.2 AP50, and heavily hidden people (v20)
+  14.2 AP50.
 - DINO-R50 trained with the same data recipes for 1.2 to 1.7 epochs (6 to 20 for YOLO): level with the V1 and V2 recipes,
   5.1 AP50 lower for V3 ([−8.5, −1.6]). With the same short recipe for both, DINO is about 21 points ahead, at about 8.5
-  times the GPU time per pass over the data.
+  times the GPU time per pass over the data (both on 640 px crops).
 - Speed on one T4 (FP16, with the flipped pass), per 1920 frame: 0.20 s (B-V1), 0.42 s (B-V2), 0.89 s (B-V3).
 
-![Test AP by distance and visibility](results/figures/test_ap_by_distance_and_visibility.png)
+![Test AP50 by distance and visibility](results/figures/test_ap50_by_distance_and_visibility.png)
 
 All numbers in machine-readable form: [`results/test_results.json`](results/test_results.json).
 
@@ -60,19 +60,20 @@ All numbers in machine-readable form: [`results/test_results.json`](results/test
 
 ![Why branch B](results/figures/why_branch_b.png)
 
-- **Starting point.** The paper's baselines, YOLOv11n and DINO, trained in the team project by Quach Gia Phuc with the protocol of ForestPersons
-  (images shrunk to 640 px), miss far and hidden people: test AP 24.1 and 26.0, below 10 AP from 50 m. At 640 px the
-  median person at 50 m is about 5 px tall (15 px in the 1920 px frame).
+- **Starting point.** A ready-made YOLO26l finds near people but loses far and hidden ones: test AP50 falls from 60.3 at
+  10 m to 18.6 at 50 m and 2.2 at 90 m, and is 2.9 for the most hidden people (v20). The median person at 50 m is 15 px
+  tall in the 1920 px frame, and only 5 px if the frame is shrunk to 640 px.
 - **B-V1** keeps the native resolution: 960 × 960 crops of the 1920 px frame for training, the whole frame at test, and a
   stride-4 (P2) head, so an 8–11 px person still covers several cells ([one later run without this head](train/ablation_without_p2/)
-  could not show whether it raises or lowers the score, report Table 21). Trained 20 epochs from COCO weights with empty
+  could not show whether it raises or lowers the score, report Table 20). Trained 20 epochs from COCO weights with empty
   forest frames and pasted people (dan-2).
 - **B-V2** fixes what B-V1's errors showed (few distinct people): it fine-tunes B-V1 for 6 epochs with better pasted
   people (dan-4) and the validation actors, twice with two seeds, and fuses the pair with Weighted Boxes Fusion (WBF).
-  The rule that accepted dan-4 was written before any dan-4 number was known.
+  The rule for dan-4 was written before any dan-4 number was known; one of its conditions (false alarms at 70–90 m) failed
+  and was dropped afterwards, because the goal is 10–50 m.
 - **B-V3** fights memorisation of the 70 training actors: four models trained from COCO weights, each with context
   adapters and its own technique (fewer NOMAD frames per epoch, MixStyle, new backgrounds from HERIDAL, synthetic
-  people from the team's renders), weight averaging (SWA) in members 1, 3 and 4, fused by WBF. Members were chosen on validation only.
+  people), weight averaging (SWA) in members 1, 3 and 4, fused by WBF. Members were chosen on validation only.
 
 ![B-V3](results/figures/b_v3_four_members.png)
 
@@ -140,23 +141,29 @@ The final weights are attached to the [GitHub Release](../../releases) of this r
 
 Checksums: [`weights/CHECKSUMS.md`](weights/CHECKSUMS.md).
 
-## Work of other members used here
+## The synthetic images
 
-This work is not mine; it is only summarised. Details belong to its authors.
+Made by another member of the team, Nguyen Duc Manh, not by me; only summarised here. **Technology:** Infinigen for the
+forest, MPFB with MakeHuman for the people, Blender for rendering. **In short:** a forest is generated, human models are
+placed in it, and the scene is rendered from drone height together with its labels. Only member 4 of B-V3 uses them.
 
-| Part | Made by | Technology | In short |
-|---|---|---|---|
-| Synthetic images | Nguyen Duc Manh | Infinigen, MPFB with MakeHuman, Blender | a forest is generated, human models are placed in it, and the scene is rendered from drone height together with its labels; only member 4 of B-V3 uses them |
-| Two baselines | Quach Gia Phuc | YOLOv11n (Ultralytics), DINO (detrex) | trained once each with the protocol of the ForestPersons paper; only their test results are used here, as a starting point |
-| Demonstration application of the team | Nguyen Duc Manh | web application and inference server in one container | shows the boxes on a live picture or a recorded video; not in this repository (the apps in `demo/` are mine) |
+![Example of the synthetic images](results/figures/synthetic_example.jpg)
 
-![Example of the synthetic data](results/figures/synthetic_example.jpg)
+*Example (made by Nguyen Duc Manh): a rendered forest scene with two people, enlarged in the corner, and two human models.
+The images used for training show one person each.*
 
-*Example of the synthetic data (made by Nguyen Duc Manh): a rendered forest scene with two people, enlarged in the corner, and two human models.*
+## Demonstration application
+
+A web page I built with Gradio (`demo/89_demo_bon_buoc.ipynb`): pick a clip, two systems and the settings, and compare
+their results frame by frame. The interface is in Vietnamese.
+
+![Demonstration application](results/figures/demo_app.jpg)
+
+*A NOMAD test clip at 30 m: the ready-made YOLO26l is correct in 16 of 85 frames, B-V3 in 75.*
 
 ## Ready-made models on the same tests
 
-Made after the experiments and not used to choose any version (report Section VI.1.2, Table 12). Models with COCO weights
+Made after the experiments and not used to choose any version (report Section VI.1, Table 11). Models with COCO weights
 only, no training on our data (`evaluation/pretrained_models_check/`):
 
 | AP50 (%) | NOMAD 10–50 m | NOMAD all | ForestPersons |
@@ -172,8 +179,7 @@ only, no training on our data (`evaluation/pretrained_models_check/`):
 
 On drone images at 10–50 m YOLO26l is ahead of the other two of size l (+4.5 [1.0, 7.9] over YOLOv8l, +4.8 [2.0, 7.6] over YOLO11l, bootstrap
 over actors), but on ForestPersons YOLOv8l is higher. The choice of YOLO26 was made before this check. The largest
-size, x, scores highest; it was not trained because of its cost. Boxes below score 0.005 are dropped here, so YOLO26s
-has 46.9 on ForestPersons instead of the 47.3 of the results table.
+size, x, scores highest; it was not trained because of its cost.
 
 ## The project and the team
 

@@ -15,11 +15,11 @@ code (`train/common_library/fa26_label_fixes.json`, `fa26_fp_audit.json`) and lo
 
 Please follow the license and terms of each dataset.
 
-## Synthetic set of the team
+## Synthetic images
 
 Made by Nguyen Duc Manh, not by me; only summarised here. **Technology:** Infinigen for the forest, MPFB with MakeHuman for
 the people, Blender for rendering. **In short:** a forest is generated, human models are placed in it, and the scene is
-rendered from drone height together with its labels. **Use in branch B:** 2,361 usable images (1920 × 1080, 15–70 m), only
+rendered from drone height together with its labels. **Use in branch B:** 2,361 images with one visible person each (1920 × 1080, 15–70 m) and 89 without a person, only
 for the fourth member of B-V3 (synthetic people pasted on real HERIDAL backgrounds). Kaggle dataset `drone_human_dataset`.
 
 ![Example of the synthetic data](results/figures/synthetic_example.jpg)
