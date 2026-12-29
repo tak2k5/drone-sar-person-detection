@@ -11,7 +11,7 @@ counts as correct when a box with score ≥ 0.25 overlaps the hand-made box with
 | SARD, two people in tall grass (both found) | `co_cao.json` | 24 | 15 | 22 |
 
 The two NOMAD clips were chosen because the difference is easy to see, so they illustrate the result and do not measure it.
-The measured results are the test scores in the main README. This table is Table 28 of the report.
+The measured results are the test scores in the main README. This table is Table 27 of the report.
 
 `mai_nha.json` and `truc_tiep_*.json`: a NOMAD video at 10 m played at its real speed to simulate a live drone. The app always
 takes the newest frame and skips the older ones. The time to send the video from the drone is not included.

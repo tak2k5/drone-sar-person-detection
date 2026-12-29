@@ -1,7 +1,7 @@
 # Extra checks with ready-made models
 
 Run in December 2026, after the experiments were finished. Their results are in Sections VI.1.2 and VI.2.2 of the
-branch B report (Tables 13, 15 and 16), and no version was chosen from them.
+branch B report (Tables 12, 14 and 15), and no version was chosen from them.
 
 | Notebook | What it does | Result file |
 |---|---|---|
@@ -22,7 +22,7 @@ does not count as people. Counted with the evaluator's rule:
 | 50 m | 1,696 | 261 | 179 | 585 | 189 |
 | 10-50 m | 5,093 | 1,693 | 336 | 2,648 | 424 |
 
-Table 16 of the report counts all systems again with one script, so its totals differ by one box: ready-made YOLO26l 1,693
+Table 15 of the report counts all systems again with one script, so its totals differ by one box: ready-made YOLO26l 1,693
 found and 337 false boxes, B-V3 2,647 found and 425 false boxes.
 
 The output files of the notebook are kept as they were written (5,185 people, B-V3 2,672 found).

@@ -2,7 +2,7 @@
 
 The step from the ready-made YOLO26l to B-V1 changes two things at once: the training, and the stride-4 (P2) head. This run
 repeats the recipe of B-V1 (20 epochs from COCO weights, seed 0) and leaves out only the P2 head, so the two effects can be
-told apart. It explains the result and changes no version. Report: Section VI.2, Table 22.
+told apart. It explains the result and changes no version. Report: Section VI.2, Table 21.
 
 AP50 on the NOMAD test, 95% interval from 2,000 bootstrap draws over the 20 test actors:
 
