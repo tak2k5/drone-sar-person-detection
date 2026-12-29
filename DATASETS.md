@@ -28,26 +28,33 @@ for the fourth member of B-V3 (synthetic people pasted on real HERIDAL backgroun
 
 ## Kaggle inputs of the training notebooks
 
-The notebooks run on Kaggle and read the inputs below (**Add Input**). Two of them are linked; the others are described
+The notebooks run on Kaggle and read the inputs below (**Add Input**). Four of them are linked; the others are described
 here and can be rebuilt with the notebook in the last column. If a link does not open, that dataset is still private.
 
 ### Linked
 
-| Input | Content | Built by |
-|---|---|---|
-| [`fa26ai71-code`](https://www.kaggle.com/datasets/tnganhkit/fa26ai71-code) | shared code, same as `train/common_library/` | upload of that folder |
-| [`fa26-nomad`](https://www.kaggle.com/datasets/tnganhkit/fa26-nomad) | NOMAD resized to 1920 px, visibility by the midpoint rule | `01_stage_nomad_1_100_1290`, then `merge-nomad` |
+| Input | Content | License | Built by |
+|---|---|---|---|
+| [`fa26ai71-code`](https://www.kaggle.com/datasets/tnganhkit/fa26ai71-code) | shared code, same as `train/common_library/` | AGPL-3.0 | upload of that folder |
+| [`fa26-nomad`](https://www.kaggle.com/datasets/tnganhkit/fa26-nomad) | NOMAD resized to 1920 px, visibility by the midpoint rule | CC BY 4.0 | `01_stage_nomad_1_100_1290`, then `merge-nomad` |
+| [`fa26-joint`](https://www.kaggle.com/datasets/tnganhkit/fa26-joint) | training and validation labels of both datasets in one file, no images | CC BY-NC-SA 4.0 | `01c_build_joint_v5` |
+| [`fa26-labels-v4`](https://www.kaggle.com/datasets/tnganhkit/fa26-labels-v4) | clean labels after the logged fixes, no images | CC BY-NC-SA 4.0 | `02c_prepare_labels_cpu_v5` |
 
-`fa26-nomad` is derived from NOMAD (Russell Bernal, Scheirer and Cleland-Huang, WACV 2024,
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Changes made: images resized, visibility levels regrouped.
+The last three are derived from the datasets of other authors:
+
+- **NOMAD:** Russell Bernal, Scheirer and Cleland-Huang, WACV 2024, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **ForestPersons** (labels only, in the last two): D. Kim et al., ICLR 2026,
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), so these two keep that license: non-commercial use,
+  shared under the same license.
+- **Changes made:** NOMAD images resized, visibility levels regrouped, labels converted to one format and corrected.
 
 ### Described only
+
+The ForestPersons images are not shared again: accept the terms on the source page above and rebuild `fa26-forestpersons`.
 
 | Input | Content | Made from | Built by |
 |---|---|---|---|
 | `fa26-forestpersons` | ForestPersons resized to 1920 px, one label format | ForestPersons | `fp-p3-1290`, then `merge-nomad` |
-| `fa26-joint` | training and validation labels of both datasets in one file, no images | ForestPersons, NOMAD | `01c_build_joint_v5` |
-| `fa26-labels-v4` | clean labels after the logged fixes, no images | ForestPersons, NOMAD | `02c_prepare_labels_cpu_v5` |
 | Output of notebook 09 | `tn_1920/` (TN): drone frames without people, 1920 px; 340 for training | NOMAD | `09_cham_cong_bang_1920` |
 | Output of notebook 15 | `dan_nguoi/` (dan-2): 1,360 images, people cut out with their box and pasted on TN frames of another place at the same height | NOMAD | `15_dan_nguoi` |
 | Output of notebook 25 | `dan4/` (dan-4): 2,718 images, people cut out along their outline and pasted on TN frames at 10–50 m, with empty patches as negative examples | NOMAD, ForestPersons, a few COCO objects | `25_dan_nguoi_4` |
