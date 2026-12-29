@@ -28,8 +28,8 @@ for the fourth member of B-V3 (synthetic people pasted on real HERIDAL backgroun
 
 ## Kaggle inputs of the training notebooks
 
-The notebooks run on Kaggle and read the inputs below (**Add Input**). Only inputs made from my code and NOMAD are linked.
-If a link does not open, that input is still private: rebuild it with the notebook in the last column.
+The notebooks run on Kaggle and read the inputs below (**Add Input**). Two of them are linked; the others are described
+here and can be rebuilt with the notebook in the last column. If a link does not open, that dataset is still private.
 
 ### Linked
 
@@ -37,24 +37,23 @@ If a link does not open, that input is still private: rebuild it with the notebo
 |---|---|---|
 | [`fa26ai71-code`](https://www.kaggle.com/datasets/tnganhkit/fa26ai71-code) | shared code, same as `train/common_library/` | upload of that folder |
 | [`fa26-nomad`](https://www.kaggle.com/datasets/tnganhkit/fa26-nomad) | NOMAD resized to 1920 px, visibility by the midpoint rule | `01_stage_nomad_1_100_1290`, then `merge-nomad` |
-| [Output of notebook 09](https://www.kaggle.com/code/tnganhkit/09-cham-1920) | `tn_1920/`: NOMAD frames without people | `09_cham_cong_bang_1920` |
-| [Output of notebook 15](https://www.kaggle.com/code/tnganhkit/15-dan-nguoi) | `dan_nguoi/` (dan-2): NOMAD people pasted on NOMAD frames without people | `15_dan_nguoi` |
 
-The last three are derived from NOMAD (Russell Bernal, Scheirer and Cleland-Huang, WACV 2024,
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Changes made: images resized, visibility levels regrouped,
-people cut out and pasted.
+`fa26-nomad` is derived from NOMAD (Russell Bernal, Scheirer and Cleland-Huang, WACV 2024,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Changes made: images resized, visibility levels regrouped.
 
-### Not shared, rebuild them
+### Described only
 
-| Input | Content | Why it is not shared | Built by |
+| Input | Content | Made from | Built by |
 |---|---|---|---|
-| `fa26-forestpersons` | ForestPersons resized to 1920 px, one label format | ForestPersons images | `fp-p3-1290`, then `merge-nomad` |
-| `fa26-joint` | labels of both datasets in one file, no images | ForestPersons labels | `01c_build_joint_v5` |
-| `fa26-labels-v4` | clean labels after the logged fixes, no images | ForestPersons labels | `02c_prepare_labels_cpu_v5` |
-| Output of notebook 25 | `dan4/` (dan-4): masked people pasted on NOMAD frames | ForestPersons people | `25_dan_nguoi_4` |
-| Output of notebook 41 | `dan4nb/` (dan-4nb): as dan-4, on HERIDAL backgrounds | ForestPersons people | `41_dan_nguoi_nen_heridal` |
-| Output of notebook 45 | `syn/` (syn-1): synthetic images prepared for training | made from Nguyen Duc Manh's images | `45_du_lieu_synthetic` |
-| Output of notebook 47 | `synb/` (synb): synthetic people on HERIDAL backgrounds | made from Nguyen Duc Manh's images | `47_synthetic_nen_heridal` |
+| `fa26-forestpersons` | ForestPersons resized to 1920 px, one label format | ForestPersons | `fp-p3-1290`, then `merge-nomad` |
+| `fa26-joint` | training and validation labels of both datasets in one file, no images | ForestPersons, NOMAD | `01c_build_joint_v5` |
+| `fa26-labels-v4` | clean labels after the logged fixes, no images | ForestPersons, NOMAD | `02c_prepare_labels_cpu_v5` |
+| Output of notebook 09 | `tn_1920/` (TN): drone frames without people, 1920 px; 340 for training | NOMAD | `09_cham_cong_bang_1920` |
+| Output of notebook 15 | `dan_nguoi/` (dan-2): 1,360 images, people cut out with their box and pasted on TN frames of another place at the same height | NOMAD | `15_dan_nguoi` |
+| Output of notebook 25 | `dan4/` (dan-4): 2,718 images, people cut out along their outline and pasted on TN frames at 10–50 m, with empty patches as negative examples | NOMAD, ForestPersons, a few COCO objects | `25_dan_nguoi_4` |
+| Output of notebook 41 | `dan4nb/` (dan-4nb): 2,716 images, as dan-4 but on real aerial backgrounds | NOMAD, ForestPersons, HERIDAL, a few COCO objects | `41_dan_nguoi_nen_heridal` |
+| Output of notebook 45 | `syn/` (syn-1): 2,450 synthetic images resized to the person size of NOMAD | Nguyen Duc Manh's images | `45_du_lieu_synthetic` |
+| Output of notebook 47 | `synb/` (synb): 2,414 images, synthetic people pasted on real aerial backgrounds | Nguyen Duc Manh's images, HERIDAL, a few COCO objects | `47_synthetic_nen_heridal` |
 
 To rebuild from zero: download the public sources, then run the notebooks of `data/01_kaggle_staging/`, `data/04_joint_set_and_labels/`,
 `evaluation/kaggle_notebooks/09_cham_cong_bang_1920.ipynb` and `data/05_augmentation_and_synthetic/`, in this order.
